@@ -1,0 +1,1249 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#05070b">
+<meta name="description" content="中英双语的两河流域文明全景网页：苏美尔、阿卡德、巴比伦、亚述、神祇图鉴、互动地图、楔形文字、汉谟拉比法典与吉尔伽美什史诗。">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2305070b'/%3E%3Cg fill='none' stroke='%23e1b657' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 25h20M9 25V13l7-5 7 5v12'/%3E%3Cpath d='M12 16h8M13 20h6M16 8V4'/%3E%3C/g%3E%3C/svg%3E">
+<title>两河流域文明全景 · Ancient Mesopotamia</title>
+<style>
+:root{
+  --bg:#05070b;
+  --bg2:#0b1118;
+  --ink:#f6ead4;
+  --muted:#c8b894;
+  --faint:#8d8067;
+  --clay:#c28b53;
+  --clay2:#e0b56f;
+  --lapis:#163e66;
+  --glaze:#0a83ad;
+  --reed:#7f986d;
+  --ox:#8d332a;
+  --gold:#e1b657;
+  --line:rgba(225,182,87,.22);
+  --panel:rgba(13,19,27,.78);
+  --panel2:rgba(18,29,40,.7);
+  --shadow:0 24px 70px rgba(0,0,0,.42);
+  --max:1180px;
+  --sans:Inter,-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC","Microsoft YaHei",Arial,sans-serif;
+  --serif:Georgia,"Noto Serif SC","Songti SC",serif;
+}
+[data-theme="light"]{
+  --bg:#ead9b8;
+  --bg2:#dfc79c;
+  --ink:#1f160d;
+  --muted:#4b3a25;
+  --faint:#775f3f;
+  --clay:#8b572d;
+  --clay2:#6d401f;
+  --lapis:#315f83;
+  --glaze:#0d6f8d;
+  --reed:#526b45;
+  --ox:#8a3026;
+  --gold:#7c5917;
+  --line:rgba(92,62,18,.28);
+  --panel:rgba(252,242,220,.86);
+  --panel2:rgba(244,228,196,.8);
+  --shadow:0 18px 42px rgba(95,69,31,.22);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;font-family:var(--sans);line-height:1.78;color:var(--ink);background:
+  radial-gradient(circle at 12% 24%,rgba(10,131,173,.13),transparent 30%),
+  radial-gradient(circle at 82% 44%,rgba(194,139,83,.11),transparent 34%),
+  linear-gradient(180deg,var(--bg),#07090d 48%,var(--bg));overflow-x:hidden}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:2;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.78' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit}
+button,input{font:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.progress{position:fixed;left:0;top:0;height:3px;width:0;z-index:1002;background:linear-gradient(90deg,var(--glaze),var(--gold),var(--clay2));box-shadow:0 0 18px rgba(225,182,87,.55)}
+.nav{position:fixed;top:3px;left:0;right:0;z-index:1000;height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 20px;background:rgba(5,7,11,.82);backdrop-filter:blur(16px) saturate(1.2);border-bottom:1px solid var(--line)}
+[data-theme="light"] .nav{background:rgba(234,217,184,.9)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--gold);font-family:var(--serif);font-weight:700;white-space:nowrap}
+.brand svg{width:28px;height:28px}
+.links{display:flex;gap:4px;max-width:calc(100% - 320px);overflow:auto;scrollbar-width:none}
+.links::-webkit-scrollbar{display:none}
+.links a{text-decoration:none;color:var(--muted);padding:7px 10px;border-radius:6px;font-size:.78rem;white-space:nowrap;transition:.25s}
+.links a:hover,.links a.active{background:rgba(225,182,87,.12);color:var(--gold)}
+.actions{display:flex;align-items:center;gap:7px}
+.iconbtn{display:inline-grid;place-items:center;min-width:34px;height:34px;border:1px solid var(--line);border-radius:7px;background:rgba(225,182,87,.06);color:var(--gold);cursor:pointer;transition:.25s}
+.iconbtn:hover{background:rgba(225,182,87,.15)}
+.iconbtn.on{background:rgba(10,131,173,.18);border-color:rgba(10,131,173,.55);color:#7bd8f3}
+.langbtn{padding:0 12px;width:auto}
+.hamb{display:none}
+.hero{min-height:100vh;position:relative;display:grid;place-items:center;padding:110px 22px 72px;isolation:isolate;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;z-index:-3;background:url("assets/mesopotamia-hero.png") center/cover no-repeat;transform:scale(1.02)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(5,7,11,.86),rgba(5,7,11,.45) 46%,rgba(5,7,11,.65)),linear-gradient(0deg,var(--bg) 0%,rgba(5,7,11,0) 28%)}
+[data-theme="light"] .hero::after{background:linear-gradient(90deg,rgba(36,25,13,.68),rgba(36,25,13,.2) 50%,rgba(36,25,13,.52)),linear-gradient(0deg,var(--bg) 0%,rgba(234,217,184,0) 28%)}
+.hero-effects{position:absolute;inset:64px 0 0;z-index:-1;pointer-events:none;overflow:hidden;mix-blend-mode:screen}
+.hero-effects::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 22% 17%,rgba(255,231,163,.42) 0 1px,transparent 1.7px),radial-gradient(circle at 47% 21%,rgba(91,199,226,.28) 0 1px,transparent 1.7px),radial-gradient(circle at 66% 36%,rgba(255,231,163,.32) 0 1px,transparent 1.7px),linear-gradient(112deg,transparent 0 37%,rgba(10,131,173,.2) 38%,transparent 40% 100%);background-size:100% 100%,100% 100%,100% 100%,260px 180px;opacity:.74;animation:heroStars 6s ease-in-out infinite alternate}
+.hero-effects::after{content:"𒀭 𒈗 𒆠 𒊩 𒌓 𒀀 𒂍 𒋛 𒆳 𒉌 𒅗 𒊒 𒁀 𒄑 𒈨 𒌋 𒁹 𒉺 𒅆";position:absolute;left:-4%;right:-4%;top:16%;color:rgba(225,182,87,.24);font-family:var(--serif);font-size:clamp(1.3rem,2.4vw,2.2rem);letter-spacing:.42em;line-height:2;white-space:normal;transform:rotate(-9deg);text-shadow:0 0 14px rgba(225,182,87,.32);animation:heroGlyphs 13s linear infinite}
+.hero-river{position:absolute;left:-12%;right:-12%;bottom:5%;height:34%;background:repeating-linear-gradient(169deg,transparent 0 30px,rgba(72,202,236,.22) 31px 34px,transparent 35px 72px),linear-gradient(90deg,transparent,rgba(10,131,173,.23),transparent);filter:drop-shadow(0 0 16px rgba(72,202,236,.34));animation:heroRiver 8.5s linear infinite}
+.hero-moon{position:absolute;left:22%;top:5%;width:38px;height:38px;border-radius:50%;box-shadow:-10px 5px 0 rgba(255,232,170,.75);filter:drop-shadow(0 0 12px rgba(255,232,170,.55));opacity:.9}
+@keyframes heroStars{from{opacity:.46}to{opacity:.9}}
+@keyframes heroGlyphs{to{transform:translateX(9%) rotate(-9deg)}}
+@keyframes heroRiver{to{transform:translateX(90px)}}
+.stars{position:fixed;inset:0;z-index:0;pointer-events:none;background-image:radial-gradient(circle at 20% 18%,rgba(255,255,255,.95) 0 1px,transparent 1.5px),radial-gradient(circle at 74% 12%,rgba(255,255,255,.85) 0 1px,transparent 1.5px),radial-gradient(circle at 58% 30%,rgba(255,255,255,.65) 0 1px,transparent 1.5px),radial-gradient(circle at 82% 48%,rgba(255,255,255,.55) 0 1px,transparent 1.5px),radial-gradient(circle at 36% 62%,rgba(225,182,87,.75) 0 1px,transparent 1.6px);background-size:100% 100%,100% 100%,100% 100%,100% 100%,420px 320px;opacity:.68;animation:starPulse 5.5s ease-in-out infinite alternate}
+.ambient{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;opacity:1;mix-blend-mode:screen}
+.sky-vault{position:absolute;inset:-18% -10% auto;height:58%;background:radial-gradient(ellipse at 52% 10%,rgba(225,182,87,.24),transparent 18%),radial-gradient(ellipse at 52% 12%,rgba(10,131,173,.17),transparent 44%),conic-gradient(from 210deg at 50% 22%,transparent 0 18deg,rgba(225,182,87,.12) 19deg 20deg,transparent 21deg 42deg,rgba(10,131,173,.12) 43deg 44deg,transparent 45deg 72deg);filter:blur(.2px);animation:vaultBreathe 9s ease-in-out infinite alternate}
+.river-glow{position:absolute;left:-18%;right:-18%;bottom:-7%;height:48%;background:repeating-linear-gradient(166deg,transparent 0 20px,rgba(10,131,173,.24) 21px 24px,transparent 25px 58px),repeating-linear-gradient(172deg,transparent 0 54px,rgba(91,199,226,.13) 55px 58px,transparent 59px 96px);filter:drop-shadow(0 0 18px rgba(10,131,173,.35));animation:riverDrift 11s linear infinite}
+.river-glow::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(91,199,226,.26),transparent);transform:translateX(-80%);animation:riverFlash 7s ease-in-out infinite}
+.glyph-field{position:absolute;inset:4% -8% auto;height:76%;background-image:linear-gradient(90deg,transparent 0 9%,rgba(225,182,87,.13) 9.4%,transparent 9.8%),radial-gradient(circle at 18% 18%,rgba(225,182,87,.3) 0 1px,transparent 1.5px);background-size:132px 100%,170px 140px;opacity:.58;animation:glyphFloat 16s linear infinite}
+.cunei-veil{position:absolute;inset:9% -2% auto;height:70%;color:rgba(225,182,87,.2);font-family:var(--serif);font-size:clamp(1.2rem,2.6vw,2.4rem);line-height:1.9;letter-spacing:.52em;white-space:pre-wrap;transform:rotate(-7deg);filter:drop-shadow(0 0 10px rgba(225,182,87,.16));animation:cuneiDrift 18s linear infinite}
+.dust{position:absolute;inset:0;background-image:radial-gradient(circle,rgba(244,212,139,.58) 0 1px,transparent 1.7px),radial-gradient(circle,rgba(91,199,226,.32) 0 1px,transparent 1.8px);background-size:76px 88px,138px 144px;animation:dustRise 12s linear infinite;opacity:.4}
+.meteor{position:absolute;width:170px;height:1px;background:linear-gradient(90deg,transparent,rgba(255,226,150,.7),transparent);top:18%;left:-20%;transform:rotate(-18deg);filter:drop-shadow(0 0 8px rgba(225,182,87,.5));animation:meteorCross 8.5s ease-in-out infinite}
+@keyframes starPulse{from{opacity:.52}to{opacity:.82}}
+@keyframes vaultBreathe{from{opacity:.45;transform:scale(1)}to{opacity:.9;transform:scale(1.08)}}
+@keyframes riverDrift{to{transform:translateX(150px)}}
+@keyframes riverFlash{50%{transform:translateX(70%)}100%{transform:translateX(120%)}}
+@keyframes glyphFloat{to{transform:translateY(-70px)}}
+@keyframes cuneiDrift{from{transform:translate3d(-4%,30px,0) rotate(-7deg)}to{transform:translate3d(6%,-55px,0) rotate(-7deg)}}
+@keyframes dustRise{from{transform:translateY(80px)}to{transform:translateY(-100px)}}
+@keyframes meteorCross{0%,58%{opacity:0;transform:translateX(0) rotate(-18deg)}66%{opacity:1}82%,100%{opacity:0;transform:translateX(145vw) rotate(-18deg)}}
+.hero-content{width:min(840px,100%);text-align:left;margin-right:auto;margin-left:max(20px,calc((100vw - var(--max))/2));padding-top:16px}
+.seal{display:inline-flex;align-items:center;gap:12px;color:var(--gold);margin-bottom:18px}
+.seal::before,.seal::after{content:"";width:58px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.seal::after{background:linear-gradient(90deg,var(--gold),transparent)}
+.seal svg{width:26px;height:26px}
+h1{font-family:var(--serif);font-size:clamp(2.4rem,7.4vw,6.7rem);line-height:1.02;margin:0 0 18px;color:var(--ink);font-weight:800;text-wrap:balance}
+.gradient-text{background:linear-gradient(90deg,#fff2c5,var(--gold),#5ebee0,var(--clay2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.subtitle{font-size:clamp(.96rem,2vw,1.18rem);color:var(--clay2);margin:0 0 16px;max-width:720px}
+.tagline{max-width:650px;color:var(--muted);font-family:var(--serif);font-size:clamp(1rem,2.3vw,1.28rem);margin:0}
+.hero-stats{display:flex;flex-wrap:wrap;gap:12px;margin:34px 0 28px}
+.stat{border:1px solid var(--line);border-radius:8px;background:rgba(5,7,11,.38);padding:14px 16px;min-width:124px;backdrop-filter:blur(8px)}
+[data-theme="light"] .stat{background:rgba(252,242,220,.42)}
+.stat b{display:block;color:var(--gold);font-family:var(--serif);font-size:1.38rem;line-height:1.1}
+.stat span{display:block;color:var(--muted);font-size:.78rem;margin-top:4px}
+.hero-index{display:grid;grid-template-columns:repeat(4,minmax(82px,1fr));gap:9px;max-width:760px}
+.hero-index a{display:flex;align-items:center;gap:8px;text-decoration:none;border:1px solid var(--line);border-radius:8px;background:rgba(13,19,27,.66);padding:10px;color:var(--muted);transition:.25s}
+[data-theme="light"] .hero-index a{background:rgba(252,242,220,.58)}
+.hero-index a:hover{transform:translateY(-3px);border-color:var(--gold);color:var(--gold)}
+.hero-index svg{width:18px;height:18px;color:var(--gold);flex:0 0 auto}
+.hero-index span{font-size:.78rem;line-height:1.25}
+.scroll{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);color:var(--gold);font-size:.72rem;opacity:.7}
+.sec{position:relative;z-index:1;max-width:var(--max);margin:0 auto;padding:88px 22px}
+.sec-head{text-align:center;margin-bottom:34px}
+.kicker{color:var(--glaze);font-size:.74rem;text-transform:uppercase;margin-bottom:9px}
+.sec h2{font-family:var(--serif);font-size:clamp(1.7rem,4vw,2.8rem);line-height:1.18;color:var(--gold);margin:0}
+.sec-head p{color:var(--faint);max-width:680px;margin:12px auto 0}
+.lede{max-width:820px;margin:0 auto 32px;padding:22px 24px;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:4px 8px 8px 4px;background:var(--panel);color:var(--muted)}
+.lede strong{color:var(--clay2)}
+.quick-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.quick{display:block;text-decoration:none;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:18px 16px;transition:.25s}
+.quick:hover{transform:translateY(-5px);border-color:var(--gold);box-shadow:var(--shadow)}
+.quick .num{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;border:1px solid var(--gold);color:var(--gold);font-family:var(--serif);margin-bottom:12px}
+.quick h3{margin:0 0 7px;color:var(--clay2);font-family:var(--serif);font-size:1.02rem}
+.quick p{margin:0;color:var(--muted);font-size:.86rem}
+.tools{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 0 20px}
+.chip{border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--muted);padding:7px 14px;cursor:pointer;transition:.2s;font-size:.82rem}
+.chip:hover,.chip.active{color:var(--gold);border-color:var(--gold);background:rgba(225,182,87,.12)}
+.search{display:flex;justify-content:center;margin-bottom:26px}
+.search input{width:min(360px,100%);border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--ink);padding:10px 16px;outline:none}
+.search input:focus{border-color:var(--gold)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(246px,1fr));gap:18px}
+.flip{height:390px;perspective:1200px;cursor:pointer}
+.flip-inner{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .75s cubic-bezier(.2,.8,.2,1)}
+.flip:hover .flip-inner,.flip:focus-within .flip-inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border:1px solid var(--line);border-radius:8px;background:var(--panel);box-shadow:var(--shadow);overflow:hidden}
+.front{display:flex;flex-direction:column;justify-content:flex-end;text-align:left;padding:0}
+.front::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,7,11,.05) 0%,rgba(5,7,11,.28) 42%,rgba(5,7,11,.92) 100%);z-index:1}
+.god-art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;transform:scale(1.02);transition:transform .55s ease,filter .55s ease;filter:saturate(.95) contrast(1.04)}
+.flip:hover .god-art{transform:scale(1.08);filter:saturate(1.08) contrast(1.08)}
+.god-front-copy{position:relative;z-index:2;padding:18px}
+.sigil{width:42px;height:42px;display:grid;place-items:center;color:var(--gold);margin:0 0 10px;border:1px solid rgba(225,182,87,.32);border-radius:50%;background:rgba(5,7,11,.52);backdrop-filter:blur(8px)}
+.sigil svg{width:25px;height:25px}
+.front h3,.back h3{font-family:var(--serif);color:var(--gold);font-size:1.24rem;line-height:1.25;margin:0}
+.latin{color:var(--clay2);font-size:.78rem;margin:4px 0 10px;font-style:italic}
+.badge{display:inline-block;color:#9fe7ff;border:1px solid rgba(10,131,173,.5);border-radius:999px;padding:3px 11px;font-size:.72rem;background:rgba(10,131,173,.12)}
+.mini{color:var(--muted);font-size:.86rem;margin:10px 0 0}
+.back{transform:rotateY(180deg);padding:20px;overflow:auto}
+.back p{color:var(--muted);font-size:.88rem;margin:10px 0}
+.attrs{display:grid;gap:8px;margin-top:14px}
+.attrs div{border-top:1px solid var(--line);padding-top:8px;color:var(--muted);font-size:.82rem}
+.attrs b{color:var(--clay2);display:block}
+.info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px}
+.info{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:22px;transition:.25s;overflow:hidden}
+.info:hover{transform:translateY(-4px);border-color:var(--gold);box-shadow:var(--shadow)}
+.info .icon{width:42px;height:42px;color:var(--gold);margin-bottom:12px}
+.info .icon svg{width:42px;height:42px}
+.info h3{margin:0;color:var(--gold);font-family:var(--serif);font-size:1.1rem}
+.info .latin{margin-bottom:10px}
+.info p{margin:0;color:var(--muted);font-size:.9rem}
+.fact{border-top:1px dashed var(--line);margin-top:12px;padding-top:10px;color:var(--faint);font-size:.82rem}
+.numeral-demo{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:0 0 28px}
+.numeral-demo .ncell{border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:12px 16px;min-width:84px;text-align:center;transition:.25s}
+.numeral-demo .ncell:hover{border-color:var(--gold);transform:translateY(-3px)}
+.numeral-demo .nglyph{font-family:var(--serif);font-size:1.5rem;color:var(--gold);letter-spacing:.04em;line-height:1.3}
+.numeral-demo .nval{display:block;color:var(--clay2);font-size:.72rem;margin-top:4px}
+.numeral-demo .nlabel{display:block;color:var(--muted);font-size:.68rem;margin-top:2px}
+.timeline{display:flex;overflow-x:auto;gap:0;margin:0 0 30px;padding:6px 4px 18px;scrollbar-width:thin}
+.timeline::-webkit-scrollbar{height:6px}
+.timeline::-webkit-scrollbar-thumb{background:rgba(225,182,87,.32);border-radius:999px}
+.tl-item{flex:0 0 auto;width:150px;position:relative;padding:0 14px 0 0;cursor:pointer;background:none;border:none;text-align:left;font:inherit;color:inherit}
+.tl-item::before{content:"";position:absolute;left:0;right:14px;top:9px;height:2px;background:linear-gradient(90deg,var(--clay),var(--glaze))}
+.tl-item:first-child::before{left:9px}
+.tl-item .tl-dot{width:11px;height:11px;border-radius:50%;background:var(--bg2);border:2px solid var(--gold);margin-bottom:10px;position:relative;z-index:1;transition:.25s}
+.tl-item:hover .tl-dot,.tl-item.active .tl-dot{background:var(--gold);box-shadow:0 0 10px rgba(225,182,87,.65)}
+.tl-item b{display:block;color:var(--gold);font-family:var(--serif);font-size:.86rem;line-height:1.3}
+.tl-item span{display:block;color:var(--faint);font-size:.72rem;margin-top:3px}
+#bgCanvas{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.85}
+.map-wrap{display:grid;grid-template-columns:minmax(340px,520px) 1fr;gap:28px;align-items:start}
+.map-panel{background:linear-gradient(145deg,#d8bd83,#b88d54);border-radius:8px;box-shadow:var(--shadow);padding:14px;border:1px solid rgba(80,48,19,.45)}
+[data-theme="light"] .map-panel{background:linear-gradient(145deg,#f1dcad,#d6ad73)}
+.map-panel svg{display:block;width:100%;height:auto}
+.site{cursor:pointer}
+.site circle{fill:var(--gold);stroke:#3b220c;stroke-width:1.8;transition:.25s}
+.site text{font-family:var(--sans);font-size:12px;fill:#38210c;paint-order:stroke;stroke:#e6ce99;stroke-width:3px}
+.site:hover circle,.site.active circle{fill:var(--ox);stroke:#230d08}
+.site:hover text,.site.active text{fill:var(--ox);font-weight:700}
+.map-info{position:sticky;top:86px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:24px;min-height:260px}
+.map-info .type{color:var(--glaze);font-size:.78rem;margin-bottom:8px}
+.map-info h3{font-family:var(--serif);color:var(--gold);font-size:1.45rem;margin:0 0 4px}
+.map-info p{color:var(--muted);margin:12px 0 0}
+.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
+table{width:100%;border-collapse:collapse;min-width:640px}
+th,td{padding:13px 15px;text-align:left;border-bottom:1px solid rgba(225,182,87,.12);vertical-align:top}
+th{color:var(--gold);background:rgba(225,182,87,.08);font-size:.84rem}
+td{color:var(--muted);font-size:.88rem}
+td:first-child{color:var(--clay2);font-weight:700}
+.law-feature{position:relative;margin:28px 0 0;display:grid;grid-template-columns:minmax(260px,.76fr) 1.24fr;gap:22px;align-items:stretch}
+.stele{position:relative;min-height:520px;border:1px solid rgba(225,182,87,.22);border-radius:8px;background:linear-gradient(145deg,rgba(12,14,15,.94),rgba(4,5,6,.98));box-shadow:inset 0 0 0 1px rgba(255,236,181,.08),0 28px 70px rgba(0,0,0,.46);overflow:hidden;padding:12px;color:#c7ad75}
+.stele::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 8%,rgba(255,231,165,.22),transparent 34%),linear-gradient(90deg,rgba(255,255,255,.08),transparent 18% 82%,rgba(0,0,0,.32));pointer-events:none;z-index:2}
+.stele-img{position:relative;z-index:1;display:block;width:100%;height:100%;min-height:496px;object-fit:cover;object-position:center top;border-radius:6px;filter:contrast(1.08) saturate(.88)}
+.stele-caption{position:absolute;left:20px;right:20px;bottom:18px;z-index:3;color:#efd28b;font-size:.76rem;line-height:1.5;background:linear-gradient(90deg,rgba(0,0,0,.72),rgba(0,0,0,.2),transparent);padding:10px 12px;border-left:2px solid rgba(225,182,87,.7)}
+.stele-relief{position:relative;height:168px;border-bottom:1px solid rgba(225,182,87,.22);margin-bottom:18px}
+.sun-god,.king{position:absolute;bottom:18px;border:1px solid rgba(225,182,87,.38);background:linear-gradient(180deg,rgba(225,182,87,.24),rgba(225,182,87,.07));box-shadow:0 0 18px rgba(225,182,87,.08)}
+.sun-god{right:38px;width:82px;height:112px;border-radius:42px 42px 6px 6px}
+.king{left:42px;width:60px;height:98px;border-radius:32px 32px 7px 7px}
+.sun-god::before{content:"✹";position:absolute;left:50%;top:-34px;transform:translateX(-50%);font-size:1.9rem;color:rgba(225,182,87,.72)}
+.sun-god::after{content:"";position:absolute;left:-56px;top:38px;width:68px;height:2px;background:linear-gradient(90deg,transparent,rgba(225,182,87,.62))}
+.king::after{content:"";position:absolute;right:-38px;top:32px;width:44px;height:2px;background:rgba(225,182,87,.52);transform:rotate(-18deg)}
+.stele-lines{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.stele-lines span{display:block;color:rgba(225,182,87,.42);font-family:var(--serif);font-size:.95rem;line-height:1.72;letter-spacing:.18em;word-break:break-all}
+.law-copy{background:linear-gradient(145deg,rgba(13,19,27,.92),rgba(18,29,40,.74));border:1px solid var(--line);border-radius:8px;padding:26px;box-shadow:var(--shadow)}
+.law-copy h3{font-family:var(--serif);font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.15;margin:0 0 12px;color:var(--gold)}
+.law-copy .song-note{border-left:3px solid var(--glaze);padding:12px 0 12px 16px;color:var(--clay2);font-family:var(--serif);margin:16px 0;background:linear-gradient(90deg,rgba(10,131,173,.1),transparent)}
+.law-copy p{color:var(--muted);margin:0 0 13px}
+.law-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:18px}
+.law-point{border:1px solid rgba(225,182,87,.18);border-radius:8px;padding:14px;background:rgba(225,182,87,.055)}
+.law-point b{display:block;color:var(--gold);font-size:.82rem;margin-bottom:4px}
+.law-point span{display:block;color:var(--muted);font-size:.86rem;line-height:1.55}
+.scroll-book{max-width:1040px;margin:0 auto}
+.book{position:relative;min-height:590px;border-radius:10px;padding:20px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;overscroll-behavior-x:contain;cursor:grab;
+  background:linear-gradient(145deg,rgba(25,32,35,.88),rgba(9,12,14,.92)),radial-gradient(circle at 50% 0,rgba(10,131,173,.2),transparent 52%);
+  box-shadow:var(--shadow);border:1px solid rgba(225,182,87,.24)}
+.book:active{cursor:grabbing}
+.book::before{content:"";position:absolute;inset:10px;border:1px solid rgba(225,182,87,.12);border-radius:7px;pointer-events:none}
+.book::after{content:"";position:absolute;left:0;right:0;bottom:0;height:52px;background:linear-gradient(0deg,rgba(0,0,0,.38),transparent);pointer-events:none}
+[data-theme="light"] .book{background:linear-gradient(145deg,rgba(201,169,111,.9),rgba(155,112,61,.9)),radial-gradient(circle at 50% 0,rgba(255,248,221,.35),transparent 52%)}
+.book::-webkit-scrollbar{height:9px}
+.book::-webkit-scrollbar-track{background:rgba(225,182,87,.08);border-radius:999px}
+.book::-webkit-scrollbar-thumb{background:rgba(225,182,87,.36);border-radius:999px}
+.book-track{display:flex;min-height:548px;width:100%}
+.tablet-page{flex:0 0 100%;min-height:548px;padding:18px clamp(10px,3vw,24px);display:grid;place-items:center;scroll-snap-align:center;scroll-snap-stop:always}
+.tablet-face{position:relative;width:min(850px,100%);min-height:500px;padding:28px;display:grid;grid-template-columns:minmax(190px,.86fr) 1.35fr;gap:22px;color:#26170b;clip-path:polygon(1.4% 6%,3% 1.8%,18% 2.6%,25% .8%,49% 2.5%,62% 1.2%,82% 2.5%,96.8% 1.4%,99% 6%,97.8% 26%,99.2% 42%,97.6% 63%,99% 91.5%,95.8% 98%,72% 96.9%,58% 99%,37% 97.1%,24% 98.4%,4% 96%,1.1% 89%,2.3% 72%,.8% 55%,2.5% 36%);
+  background:
+    radial-gradient(ellipse at 24% 12%,rgba(255,229,165,.48),transparent 46%),
+    radial-gradient(ellipse at 74% 88%,rgba(72,39,13,.2),transparent 48%),
+    repeating-linear-gradient(9deg,rgba(88,51,20,.09) 0 1px,transparent 1px 34px),
+    repeating-linear-gradient(91deg,rgba(88,51,20,.08) 0 1px,transparent 1px 42px),
+    linear-gradient(135deg,#c49455,#9a6232 54%,#b9793d);
+  box-shadow:inset 0 0 0 2px rgba(47,24,7,.22),inset 0 18px 42px rgba(255,231,178,.16),inset 0 -34px 52px rgba(49,25,8,.34),0 22px 52px rgba(0,0,0,.42)}
+[data-theme="light"] .tablet-face{background:radial-gradient(ellipse at 24% 12%,rgba(255,240,190,.55),transparent 46%),radial-gradient(ellipse at 74% 88%,rgba(72,39,13,.14),transparent 48%),repeating-linear-gradient(0deg,rgba(88,51,20,.07) 0 1px,transparent 1px 36px),repeating-linear-gradient(90deg,rgba(88,51,20,.06) 0 1px,transparent 1px 44px),linear-gradient(135deg,#ddb879,#bd864d 54%,#d09a5a)}
+.tablet-face::before{content:"";position:absolute;inset:14px;border:1px solid rgba(53,29,11,.22);border-radius:3px;pointer-events:none}
+.tablet-face::after{content:"";position:absolute;left:5%;right:5%;bottom:4%;height:18px;background:linear-gradient(90deg,transparent,rgba(43,22,7,.28),transparent);filter:blur(12px);pointer-events:none}
+.tablet-inscription{position:relative;display:flex;flex-direction:column;gap:10px;padding:10px 0 10px 4px;border-right:1px solid rgba(54,30,12,.2)}
+.seal-mark{width:76px;height:76px;border-radius:50%;border:2px solid rgba(58,31,12,.32);display:grid;place-items:center;color:rgba(58,31,12,.44);font-size:1.55rem;margin:0 auto 4px;box-shadow:inset 0 4px 12px rgba(48,25,9,.22)}
+.cunei-row{font-size:1.12rem;letter-spacing:.16em;line-height:1.15;color:rgba(55,29,10,.46);text-shadow:0 1px 0 rgba(255,220,160,.22);word-break:break-all}
+.cunei-row:nth-child(odd){transform:translateX(8px);opacity:.82}
+.tablet-translation{position:relative;align-self:stretch;background:rgba(255,220,150,.16);border:1px solid rgba(58,31,12,.2);border-radius:4px;padding:24px 26px;box-shadow:inset 0 1px 0 rgba(255,235,180,.18)}
+.tablet-page .chap{position:relative;color:#593315;font-size:.74rem;text-transform:uppercase;font-weight:800;letter-spacing:.08em;margin-bottom:8px}
+.tablet-page h3{position:relative;font-family:var(--serif);font-size:clamp(1.42rem,3.1vw,2.05rem);line-height:1.24;margin:0 0 14px;color:#351e0d}
+.tablet-page p{position:relative;font-family:var(--serif);font-size:clamp(.94rem,1.55vw,1.03rem);line-height:2.02;margin:0}
+.book-quote{position:relative;border-left:3px solid rgba(53,29,11,.34);margin-top:18px;padding-left:14px;opacity:.82;font-style:italic}
+.tablet-meta{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px;padding-top:14px;border-top:1px dashed rgba(53,29,11,.28)}
+.tablet-meta div{font-size:.8rem;line-height:1.55;color:#3f260f}
+.tablet-meta b{display:block;font-size:.68rem;color:#6a3b16;text-transform:uppercase;letter-spacing:.06em}
+.book-hint{text-align:center;color:var(--faint);font-size:.78rem;margin:12px 0 0}
+.book-nav{display:flex;justify-content:center;align-items:center;gap:9px;margin-top:16px;flex-wrap:wrap}
+.book-nav button{border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--gold);min-width:42px;height:38px;padding:0 14px;cursor:pointer}
+.book-nav button:hover:not(:disabled){background:rgba(225,182,87,.14)}
+.book-nav button:disabled{opacity:.35;cursor:default}
+.book-nav span{color:var(--faint);font-size:.82rem;min-width:74px;text-align:center}
+.book-dots{display:flex;justify-content:center;gap:6px;margin-top:12px;flex-wrap:wrap}
+.book-dots button{width:8px;height:8px;border-radius:999px;border:none;background:rgba(225,182,87,.28);padding:0;cursor:pointer}
+.book-dots button.active{background:var(--gold);transform:scale(1.35)}
+.glossary{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.term{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:17px}
+.term h3{font-family:var(--serif);font-size:1rem;color:var(--gold);margin:0 0 3px}
+.term small{color:var(--clay2)}
+.term p{color:var(--muted);font-size:.86rem;margin:8px 0 0}
+.faq{max-width:820px;margin:0 auto}
+details{background:var(--panel);border:1px solid var(--line);border-radius:8px;margin-bottom:12px;overflow:hidden}
+summary{cursor:pointer;color:var(--gold);font-weight:700;padding:16px 20px;list-style:none}
+summary::-webkit-details-marker{display:none}
+details p{border-top:1px solid var(--line);margin:0;padding:16px 20px;color:var(--muted)}
+.sources{max-width:980px;margin:0 auto;color:var(--muted)}
+.sources a{color:var(--clay2)}
+.source-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:16px}
+.source-card{display:block;text-decoration:none;border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:15px;transition:.2s}
+.source-card:hover{transform:translateY(-3px);border-color:var(--gold)}
+.source-card b{display:block;color:var(--gold);font-family:var(--serif);font-size:1rem;margin-bottom:4px}
+.source-card span{display:block;color:var(--muted);font-size:.83rem;line-height:1.55}
+.footer{position:relative;z-index:1;padding:54px 22px 62px;color:var(--muted);border-top:1px solid var(--line);background:linear-gradient(180deg,rgba(5,7,11,.24),rgba(5,7,11,.86))}
+.footer-grid{max-width:var(--max);margin:0 auto;display:grid;grid-template-columns:1.25fr .75fr .75fr;gap:28px;align-items:start}
+.footer-brand{display:flex;align-items:center;gap:10px;color:var(--gold);font-family:var(--serif);font-size:1.25rem;font-weight:700;margin-bottom:10px}
+.footer-brand svg{width:28px;height:28px}
+.footer p{margin:0;color:var(--muted)}
+.footer h3{margin:0 0 10px;color:var(--gold);font-family:var(--serif);font-size:1rem}
+.footer a{display:block;text-decoration:none;color:var(--muted);font-size:.86rem;margin:6px 0}
+.footer a:hover{color:var(--gold)}
+.footer-bottom{max-width:var(--max);margin:28px auto 0;padding-top:18px;border-top:1px solid rgba(225,182,87,.14);font-size:.8rem;color:var(--faint)}
+.to-top{position:fixed;right:22px;bottom:22px;z-index:900;opacity:0;visibility:hidden;transition:.25s}
+.to-top.show{opacity:1;visibility:visible}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
+.hidden{display:none!important}
+@media(max-width:980px){
+  .links{display:none;position:absolute;top:64px;left:0;right:0;max-width:none;background:var(--bg);border-bottom:1px solid var(--line);padding:12px;flex-direction:column}
+  .links.open{display:flex}
+  .hamb{display:inline-grid}
+  .hero-content{margin-left:0}
+  .hero-index{grid-template-columns:repeat(3,1fr)}
+  .quick-grid{grid-template-columns:repeat(2,1fr)}
+  .map-wrap{grid-template-columns:1fr}
+  .map-info{position:static}
+  .law-feature{grid-template-columns:1fr}
+  .stele{min-height:auto}
+  .stele-img{min-height:430px}
+  .footer-grid{grid-template-columns:1fr}
+  .book{min-height:660px;padding:12px}
+  .tablet-page{min-height:620px;padding:12px 4px}
+  .tablet-face{min-height:580px;padding:26px 22px;grid-template-columns:1fr}
+  .tablet-inscription{border-right:none;border-bottom:1px solid rgba(54,30,12,.2);padding-bottom:14px}
+  .cunei-row{font-size:.98rem}
+  .tablet-meta{grid-template-columns:1fr}
+}
+@media(max-width:620px){
+  .nav{padding:0 12px}
+  .brand span{display:none}
+  .hero{padding-left:16px;padding-right:16px}
+  .hero-index,.quick-grid{grid-template-columns:1fr 1fr}
+  .stat{min-width:calc(50% - 8px)}
+  .sec{padding:62px 16px}
+  .flip{height:360px}
+  .law-copy{padding:20px}
+  .law-grid{grid-template-columns:1fr}
+  .stele{min-height:auto;padding:10px}
+  .stele-img{min-height:360px}
+  .stele-relief{height:126px}
+  .stele-lines span{font-size:.82rem}
+  .book-nav button{min-width:38px;padding:0 11px}
+}
+@media(hover:none){
+  .flip{height:auto;min-height:330px}
+  .flip-inner,.flip:hover .flip-inner{transform:none}
+  .back{position:relative;transform:none;display:block;border-top:none;border-radius:0 0 8px 8px;box-shadow:none}
+  .front{position:relative;border-radius:8px 8px 0 0;box-shadow:none}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<link rel="stylesheet" href="redesign.css?v=20260823-3">
+</head>
+<body>
+<div class="stars" aria-hidden="true"></div>
+<canvas id="bgCanvas" aria-hidden="true"></canvas>
+<div class="ambient" aria-hidden="true">
+  <div class="sky-vault"></div>
+  <div class="glyph-field"></div>
+  <div class="cunei-veil">𒀭 𒈗 𒆠 𒊩 𒌓 𒀀 𒂍 𒋛 𒆳 𒉌 𒅗 𒊒 𒁀 𒄑
+𒈨 𒌋 𒁹 𒉺 𒅆 𒀝 𒊬 𒌦 𒇻 𒂊 𒀜 𒁉 𒅎
+𒋫 𒄿 𒉡 𒊕 𒆜 𒈠 𒁺 𒊑 𒄀 𒌍 𒀭 𒈗</div>
+  <div class="river-glow"></div>
+  <div class="dust"></div>
+  <div class="meteor"></div>
+</div>
+<div class="progress" id="progress"></div>
+<nav class="nav" aria-label="主导航">
+  <a class="brand" href="#home" aria-label="Ancient Mesopotamia">
+    <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 25h22M8 25V12l8-5 8 5v13"/><path d="M11 25v-9h10v9M12 12h8M10 16h12"/><path d="M16 7v-3"/></svg>
+    <span data-i18n="nav.title">两河流域文明</span>
+  </a>
+  <div class="links" id="links">
+    <a href="#quick" data-i18n="nav.quick">速览</a>
+    <a href="#pantheon" data-i18n="nav.pantheon">神祇</a>
+    <a href="#cities" data-i18n="nav.cities">城市</a>
+    <a href="#writing" data-i18n="nav.writing">楔形文字</a>
+    <a href="#science" data-i18n="nav.science">数字与科学</a>
+    <a href="#map" data-i18n="nav.map">地图</a>
+    <a href="#society" data-i18n="nav.society">日常生活</a>
+    <a href="#numbers" data-i18n="nav.numbers">冷知识</a>
+    <a href="#history" data-i18n="nav.history">历史</a>
+    <a href="#myth" data-i18n="nav.myth">史诗</a>
+    <a href="#glossary" data-i18n="nav.glossary">术语</a>
+    <a href="#faq" data-i18n="nav.faq">问答</a>
+  </div>
+  <div class="actions">
+    <button class="iconbtn langbtn" id="langBtn" type="button" aria-label="切换语言">EN</button>
+    <button class="iconbtn" id="soundBtn" type="button" aria-label="声音">
+      <svg id="soundIcon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 14V10h4l5-4v12l-5-4H4Z"/><path d="M17 9.5a4 4 0 0 1 0 5" opacity=".55"/></svg>
+    </button>
+    <button class="iconbtn" id="themeBtn" type="button" aria-label="切换主题">
+      <svg id="themeIcon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12.8A8.2 8.2 0 1 1 11.2 3 6.5 6.5 0 0 0 21 12.8Z"/></svg>
+    </button>
+    <button class="iconbtn hamb" type="button" id="menuBtn" aria-label="菜单" aria-controls="links" aria-expanded="false">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <span class="ai-label hero-ai" data-i18n="ui.ai">AI 生成</span>
+  <div class="hero-effects" aria-hidden="true"><div class="hero-river"></div><div class="hero-moon"></div></div>
+  <div class="hero-content">
+    <div class="hero-era" aria-hidden="true"><span>c. 3500 BCE</span><span>539 BCE</span></div>
+    <p class="hero-monument" aria-hidden="true">ANCIENT<br>MESOPOTAMIA</p>
+    <div class="seal">
+      <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 24h20M9 24v-9l7-6 7 6v9"/><path d="M12 18h8M13 21h6"/></svg>
+    </div>
+    <h1 class="gradient-text" data-i18n="hero.title">两河流域文明全景</h1>
+    <p class="subtitle" data-i18n="hero.sub">Ancient Mesopotamia · 苏美尔 · 巴比伦 · 亚述</p>
+    <p class="tagline" data-i18n="hero.tag">在底格里斯与幼发拉底之间，城市、文字、法典、史诗与帝国第一次改变了人类生活的尺度。</p>
+    <div class="hero-stats" id="heroStats"></div>
+    <nav class="hero-index" id="heroIndex" aria-label="章节索引"></nav>
+  </div>
+  <div class="scroll" data-i18n="ui.scroll">向下滚动</div>
+</header>
+
+<main>
+<section class="sec" id="quick">
+  <div class="sec-head reveal">
+    <div class="kicker" data-i18n="quick.kicker">00 · 五分钟路线</div>
+    <h2 data-i18n="quick.title">五分钟看懂两河流域</h2>
+    <p data-i18n="quick.desc">先走这条线，再看下面的神祇、城市、地图和史诗，会更容易把碎片连起来。</p>
+  </div>
+  <div class="quick-grid reveal" id="quickGrid"></div>
+</section>
+
+<section class="sec" id="pantheon">
+  <div class="sec-head reveal">
+    <div class="kicker" data-i18n="pantheon.kicker">01 · 众神体系</div>
+    <h2 data-i18n="pantheon.title">众神图鉴</h2>
+    <p data-i18n="pantheon.desc">两河流域神话不是一个封闭体系，而是苏美尔、阿卡德、巴比伦与亚述长期叠合的结果。</p>
+  </div>
+  <div class="lede reveal" data-i18n="pantheon.lede">两河流域的神祇常常拥有双名：苏美尔名与阿卡德/巴比伦名并行，例如 <strong>Inanna / Ishtar</strong>、<strong>Utu / Shamash</strong>、<strong>Enki / Ea</strong>。城市也有自己的主神：乌鲁克崇拜伊南娜，尼普尔崇拜恩利尔，巴比伦抬高马尔杜克，亚述则把国家力量投射到阿舒尔身上。</div>
+  <div class="tools reveal" id="godFilters"></div>
+  <div class="search reveal"><input id="godSearch" type="search" placeholder="搜索神名、领域或城市…"></div>
+  <div class="cards" id="godCards"></div>
+</section>
+
+<section class="sec" id="cities">
+  <div class="sec-head reveal">
+    <div class="kicker" data-i18n="cities.kicker">02 · 城市、遗迹与圣物</div>
+    <h2 data-i18n="cities.title">城市、遗迹与圣物</h2>
+    <p data-i18n="cities.desc">如果古埃及的主视觉是金字塔，两河流域的主视觉就是泥砖神庙塔、楔形文字泥板与蓝釉城门。</p>
+  </div>
+  <div class="lede reveal" data-i18n="cities.lede">这里的城市不是宫殿附属品，而是文明本身的发动机。神庙管理土地与工坊，书记员记录粮食与劳役，城墙保护仓库，王权则在法典、浮雕和胜利铭文中塑形。</div>
+  <div class="info-grid" id="cityGrid"></div>
+</section>
+
+<section class="sec" id="writing">
+  <div class="sec-head reveal">
+    <div class="kicker" data-i18n="writing.kicker">03 · 楔形文字与法典</div>
+    <h2 data-i18n="writing.title">楔形文字与法典</h2>
+    <p data-i18n="writing.desc">从记账符号到王室图书馆，两河流域把行政、文学与法律都压进了泥板。</p>
+  </div>
+  <div class="lede reveal" data-i18n="writing.lede">楔形文字最早服务于神庙经济：羊、谷物、啤酒、劳役、仓储。后来它可以书写苏美尔语、阿卡德语、赫梯语等多种语言。泥板晒干或烧硬后反而极耐久，所以今天我们读到大量合同、书信、占卜、数学题与史诗。</div>
+  <div class="info-grid" id="writingGrid"></div>
+  <div class="table-wrap reveal" style="margin-top:28px"><table id="lawTable"></table></div>
+  <div class="law-feature reveal" id="hammurabi">
+    <div class="stele" aria-hidden="true">
+      <img class="stele-img" src="assets/hammurabi-stele.png" alt="">
+      <span class="ai-label stele-ai" data-i18n="ui.ai">AI 生成</span>
+      <div class="stele-caption" data-i18n="hammurabi.caption">写实化石碑意象：黑色玄武岩、顶部授权浮雕、下方楔形文字列。</div>
+    </div>
+    <div class="law-copy">
+      <div class="kicker" data-i18n="hammurabi.kicker">重点专题 · 汉谟拉比法典</div>
+      <h3 data-i18n="hammurabi.title">“爱在西元前”的那块石碑，为什么重要？</h3>
+      <div class="object-record" aria-label="汉谟拉比法典石碑藏品信息">
+        <span><small>CATALOGUE / 编号</small><b>SB 8</b></span>
+        <span><small>HEIGHT / 高度</small><b>2.25 m</b></span>
+        <span><small>DATE / 年代</small><b>c. 1750 BCE</b></span>
+      </div>
+      <p data-i18n="hammurabi.body1">汉谟拉比法典约属于公元前 18 世纪的古巴比伦时期，石碑顶部描绘国王站在太阳神沙玛什面前接受权杖与环，下面刻满阿卡德语楔形文字。它不是世界上最早的法律，但它是保存最完整、最有视觉辨识度的古代法典之一。</p>
+      <p data-i18n="hammurabi.body2">它把王权、神圣正义和日常生活放在同一块石碑上：债务、租佃、商业、婚姻、继承、伤害、奴隶和职业责任都被写入规则。读它时不只是看“严厉刑罚”，也要看一个城市国家如何想象秩序、证据、赔偿和社会等级。</p>
+      <div class="song-note" data-i18n="hammurabi.song">周杰伦《爱在西元前》让很多人第一次听见“汉谟拉比法典”这个名字。网页这里不引用歌词，而是把这首歌当作流行文化入口：从一个浪漫意象，走回真实的巴比伦、石碑、楔形文字和法的观念。</div>
+      <div class="law-grid">
+        <div class="law-point"><b data-i18n="hammurabi.p1t">不是第一部法典</b><span data-i18n="hammurabi.p1b">它之前已有乌尔纳姆法典等传统；汉谟拉比法典的重要性在于完整度、传播度和政治象征。</span></div>
+        <div class="law-point"><b data-i18n="hammurabi.p2t">“以眼还眼”只是其中一面</b><span data-i18n="hammurabi.p2b">条文同时涉及价格、工资、租金、家庭、医学责任和工程责任，社会信息量非常大。</span></div>
+        <div class="law-point"><b data-i18n="hammurabi.p3t">法律也是王权宣传</b><span data-i18n="hammurabi.p3b">石碑把国王塑造成受神授权的公正执行者，让法律成为可观看的政治图像。</span></div>
+        <div class="law-point"><b data-i18n="hammurabi.p4t">现代读法要小心</b><span data-i18n="hammurabi.p4b">它反映的是等级社会，不等于现代平等法治；正因如此，它很适合用来比较古今法律观。</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="science">
+  <div class="sec-head reveal">
+    <div class="kicker" data-i18n="science.kicker">04 · 数字、天文与科学遗产</div>
+    <h2 data-i18n="science.title">数字、天文与科学遗产</h2>
+    <p data-i18n="science.desc">泥板不只写故事，也写方程、星表和药方——两河流域是最早把自然量化的地方之一。</p>
+  </div>
+  <div class="lede reveal" data-i18n="science.lede">两河流域用<strong>六十进制</strong>（以 60 为基数）而非十进制记账与测量，这套系统至今仍活在我们的钟表与圆周角度里。书记员学校（<strong>edubba，“泥板之屋”</strong>）训练学生做乘法表、平方表，甚至勾股数——著名的普林顿 322 号泥板（Plimpton 322，约公元前 1800 年）记录了一串毕达哥拉斯数组，比毕达哥拉斯本人早了一千多年。</div>
+  <div class="numeral-demo reveal" id="numeralDemo"></div>
+  <div class="info-grid" id="scienceGrid"></div>
+</section>
+
+<section class="sec" id="map">
+  <div class="sec-head reveal">
+    <div class="kicker" data-i18n="map.kicker">05 · 两河地图</div>
+    <h2 data-i18n="map.title">两河地图</h2>
+    <p data-i18n="map.desc">点击地图上的金点，看看乌鲁克、乌尔、尼普尔、巴比伦、亚述与尼尼微如何分布。</p>
+  </div>
+  <div class="map-wrap reveal">
+    <div class="map-panel" id="mapPanel"></div>
+    <div class="map-info" id="mapInfo"></div>
+  </div>
+</section>
+
+<section class="sec" id="society">
+  <div class="sec-head reveal">
+    <div class="kicker" data-i18n="society.kicker">06 · 日常生活与社会</div>
+    <h2 data-i18n="society.title">日常生活与社会</h2>
+    <p data-i18n="society.desc">神庙与王权之下，普通人怎样吃饭、结婚、劳作与被法律对待？</p>
+  </div>
+  <div class="lede reveal" data-i18n="society.lede">汉谟拉比法典把居民大致分成三层：<strong>阿维鲁姆（awīlum，自由人）</strong>、<strong>穆什凯努姆（muškēnum，依附平民）</strong>与<strong>瓦尔杜姆（wardum，奴隶）</strong>，同一伤害在法典里对不同身份判罚不同，这正是研究古代社会分层最直接的材料。</div>
+  <div class="info-grid" id="societyGrid"></div>
+</section>
+
+<section class="sec" id="numbers">
+  <div class="sec-head reveal">
+    <div class="kicker" data-i18n="numbers.kicker">07 · 数字与冷知识</div>
+    <h2 data-i18n="numbers.title">数字与冷知识</h2>
+    <p data-i18n="numbers.desc">一些让两河流域从“远古”变得具体的尺度。</p>
+  </div>
+  <div class="info-grid" id="numberGrid"></div>
+</section>
+
+<section class="sec" id="history">
+  <div class="sec-head reveal">
+    <div class="kicker" data-i18n="history.kicker">08 · 历史泥板档案</div>
+    <h2 data-i18n="history.title">历史卷轴</h2>
+    <p data-i18n="history.desc">从乌鲁克城市革命到新巴比伦的蓝釉城门，再到波斯征服。</p>
+  </div>
+  <div class="timeline reveal" id="timeline" aria-label="历史时间轴"></div>
+  <div class="scroll-book reveal">
+    <div class="book" id="historyBook"></div>
+    <div class="book-hint" data-i18n="book.hint">拖动泥板左右滑动，或用按钮快速跳到最前/最后。</div>
+    <div class="book-nav">
+      <button id="histFirst" type="button" aria-label="第一页">«</button>
+      <button id="histPrev" type="button" aria-label="上一页">‹</button>
+      <span id="histCount" aria-live="polite"></span>
+      <button id="histNext" type="button" aria-label="下一页">›</button>
+      <button id="histLast" type="button" aria-label="最后页">»</button>
+    </div>
+    <div class="book-dots" id="histDots"></div>
+  </div>
+</section>
+
+<section class="sec" id="myth">
+  <div class="sec-head reveal">
+    <div class="kicker" data-i18n="myth.kicker">09 · 吉尔伽美什与创世神话</div>
+    <h2 data-i18n="myth.title">吉尔伽美什与创世神话</h2>
+    <p data-i18n="myth.desc">两河流域最迷人的地方，是它把城市政治、神明意志与人的恐惧写成了文学。</p>
+  </div>
+  <div class="scroll-book reveal">
+    <div class="book" id="mythBook"></div>
+    <div class="book-hint" data-i18n="book.hint">拖动泥板左右滑动，或用按钮快速跳到最前/最后。</div>
+    <div class="book-nav">
+      <button id="mythFirst" type="button" aria-label="第一页">«</button>
+      <button id="mythPrev" type="button" aria-label="上一页">‹</button>
+      <span id="mythCount" aria-live="polite"></span>
+      <button id="mythNext" type="button" aria-label="下一页">›</button>
+      <button id="mythLast" type="button" aria-label="最后页">»</button>
+    </div>
+    <div class="book-dots" id="mythDots"></div>
+  </div>
+</section>
+
+<section class="sec" id="glossary">
+  <div class="sec-head reveal">
+    <div class="kicker" data-i18n="glossary.kicker">10 · 术语表</div>
+    <h2 data-i18n="glossary.title">术语表</h2>
+    <p data-i18n="glossary.desc">读两河流域时最常碰到的词。</p>
+  </div>
+  <div class="glossary" id="glossaryGrid"></div>
+</section>
+
+<section class="sec" id="faq">
+  <div class="sec-head reveal">
+    <div class="kicker" data-i18n="faq.kicker">11 · 常见误解</div>
+    <h2 data-i18n="faq.title">常见误解与问答</h2>
+    <p data-i18n="faq.desc">把“巴别塔”“空中花园”“第一文明”这些说法放回历史语境。</p>
+  </div>
+  <div class="faq" id="faqList"></div>
+</section>
+
+<section class="sec" id="sources">
+  <div class="sec-head reveal">
+    <div class="kicker" data-i18n="sources.kicker">12 · 资料来源</div>
+    <h2 data-i18n="sources.title">资料来源</h2>
+  </div>
+  <div class="sources reveal" data-i18n="sources.body">
+    本页为科普型设计稿，年代与解释取通行概述口径。可继续参考 British Museum、Cambridge Archaeology、The Met Heilbrunn Timeline、Penn Museum 的 Mesopotamia 条目。首屏图片由 AI 生成。
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand">
+        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 25h22M8 25V12l8-5 8 5v13"/><path d="M11 25v-9h10v9M12 12h8M10 16h12"/><path d="M16 7v-3"/></svg>
+        <span data-i18n="footer.title">两河流域文明全景</span>
+      </div>
+      <p data-i18n="footer.body">从河流、泥板、神庙塔、法典到史诗，把苏美尔、巴比伦与亚述放在同一条文明长河里阅读。</p>
+    </div>
+    <div>
+      <h3 data-i18n="footer.explore">继续探索</h3>
+      <a href="#hammurabi" data-i18n="footer.linkLaw">汉谟拉比法典</a>
+      <a href="#history" data-i18n="footer.linkHistory">历史泥板档案</a>
+      <a href="#myth" data-i18n="footer.linkMyth">吉尔伽美什与创世神话</a>
+      <a href="#sources" data-i18n="footer.linkSources">资料来源</a>
+    </div>
+    <div>
+      <h3 data-i18n="footer.audio">声音与视觉</h3>
+      <p data-i18n="footer.note">背景音需点击右上角喇叭开启；当前版本以河水、拨弦、芦笛、低鼓和小铃营造古代两河氛围。</p>
+    </div>
+  </div>
+  <div class="footer-bottom" data-i18n="footer.credit">教育型网页设计稿。图片含 AI 生成素材；历史信息以博物馆与大学资料为参考。</div>
+</footer>
+<button class="iconbtn to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+var Lang='zh';
+try{Lang=localStorage.getItem('mesoLangV2')||'zh'}catch(e){}
+function T(o){return o && (o[Lang] || o.zh) || ''}
+function aiLabel(){return '<span class="ai-label">'+(Lang==='zh'?'AI 生成':'AI GENERATED')+'</span>'}
+var I18N={
+zh:{
+  'nav.title':'两河流域文明','nav.quick':'速览','nav.pantheon':'神祇','nav.cities':'城市','nav.writing':'楔形文字','nav.science':'数字与科学','nav.map':'地图','nav.society':'日常生活','nav.numbers':'冷知识','nav.history':'历史','nav.myth':'史诗','nav.glossary':'术语','nav.faq':'问答',
+  'hero.title':'两河流域文明全景','hero.sub':'苏美尔 · 巴比伦 · 亚述','hero.tag':'在底格里斯与幼发拉底之间，城市、文字、法典、史诗与帝国第一次改变了人类生活的尺度。','ui.scroll':'向下滚动','ui.ai':'AI 生成',
+  'quick.kicker':'00 · 五分钟路线','quick.title':'五分钟看懂两河流域','quick.desc':'先走这条线，再看下面的神祇、城市、地图和史诗，会更容易把碎片连起来。',
+  'pantheon.kicker':'01 · 众神体系','pantheon.title':'众神图鉴','pantheon.desc':'两河流域神话不是一个封闭体系，而是苏美尔、阿卡德、巴比伦与亚述长期叠合的结果。',
+  'pantheon.lede':'两河流域的神祇常常拥有双名：苏美尔名与阿卡德/巴比伦名并行，例如 <strong>Inanna / Ishtar</strong>、<strong>Utu / Shamash</strong>、<strong>Enki / Ea</strong>。城市也有自己的主神：乌鲁克崇拜伊南娜，尼普尔崇拜恩利尔，巴比伦抬高马尔杜克，亚述则把国家力量投射到阿舒尔身上。',
+  'cities.kicker':'02 · 城市、遗迹与圣物','cities.title':'城市、遗迹与圣物','cities.desc':'如果古埃及的主视觉是金字塔，两河流域的主视觉就是泥砖神庙塔、楔形文字泥板与蓝釉城门。','cities.lede':'这里的城市不是宫殿附属品，而是文明本身的发动机。神庙管理土地与工坊，书记员记录粮食与劳役，城墙保护仓库，王权则在法典、浮雕和胜利铭文中塑形。',
+  'writing.kicker':'03 · 楔形文字与法典','writing.title':'楔形文字与法典','writing.desc':'从记账符号到王室图书馆，两河流域把行政、文学与法律都压进了泥板。','writing.lede':'楔形文字最早服务于神庙经济：羊、谷物、啤酒、劳役、仓储。后来它可以书写苏美尔语、阿卡德语、赫梯语等多种语言。泥板晒干或烧硬后反而极耐久，所以今天我们读到大量合同、书信、占卜、数学题与史诗。',
+  'hammurabi.kicker':'重点专题 · 汉谟拉比法典','hammurabi.title':'“爱在西元前”的那块石碑，为什么重要？','hammurabi.body1':'汉谟拉比法典约属于公元前 18 世纪的古巴比伦时期，石碑顶部描绘国王站在太阳神沙玛什面前接受权杖与环，下面刻满阿卡德语楔形文字。它不是世界上最早的法律，但它是保存最完整、最有视觉辨识度的古代法典之一。','hammurabi.body2':'它把王权、神圣正义和日常生活放在同一块石碑上：债务、租佃、商业、婚姻、继承、伤害、奴隶和职业责任都被写入规则。读它时不只是看“严厉刑罚”，也要看一个城市国家如何想象秩序、证据、赔偿和社会等级。','hammurabi.song':'周杰伦《爱在西元前》让很多人第一次听见“汉谟拉比法典”这个名字。网页这里不引用歌词，而是把这首歌当作流行文化入口：从一个浪漫意象，走回真实的巴比伦、石碑、楔形文字和法的观念。','hammurabi.caption':'写实化石碑意象：黑色玄武岩、顶部授权浮雕、下方楔形文字列。','hammurabi.p1t':'不是第一部法典','hammurabi.p1b':'它之前已有乌尔纳姆法典等传统；汉谟拉比法典的重要性在于完整度、传播度和政治象征。','hammurabi.p2t':'“以眼还眼”只是其中一面','hammurabi.p2b':'条文同时涉及价格、工资、租金、家庭、医学责任和工程责任，社会信息量非常大。','hammurabi.p3t':'法律也是王权宣传','hammurabi.p3b':'石碑把国王塑造成受神授权的公正执行者，让法律成为可观看的政治图像。','hammurabi.p4t':'现代读法要小心','hammurabi.p4b':'它反映的是等级社会，不等于现代平等法治；正因如此，它很适合用来比较古今法律观。',
+  'science.kicker':'04 · 数字、天文与科学遗产','science.title':'数字、天文与科学遗产','science.desc':'泥板不只写故事，也写方程、星表和药方——两河流域是最早把自然量化的地方之一。','science.lede':'两河流域用<strong>六十进制</strong>（以 60 为基数）而非十进制记账与测量，这套系统至今仍活在我们的钟表与圆周角度里。书记员学校（<strong>edubba，“泥板之屋”</strong>）训练学生做乘法表、平方表，甚至勾股数——著名的普林顿 322 号泥板（Plimpton 322，约公元前 1800 年）记录了一串毕达哥拉斯数组，比毕达哥拉斯本人早了一千多年。',
+  'map.kicker':'05 · 两河地图','map.title':'两河地图','map.desc':'点击地图上的金点，看看乌鲁克、乌尔、尼普尔、巴比伦、亚述与尼尼微如何分布。',
+  'society.kicker':'06 · 日常生活与社会','society.title':'日常生活与社会','society.desc':'神庙与王权之下，普通人怎样吃饭、结婚、劳作与被法律对待？','society.lede':'汉谟拉比法典把居民大致分成三层：<strong>阿维鲁姆（awīlum，自由人）</strong>、<strong>穆什凯努姆（muškēnum，依附平民）</strong>与<strong>瓦尔杜姆（wardum，奴隶）</strong>，同一伤害在法典里对不同身份判罚不同，这正是研究古代社会分层最直接的材料。',
+  'numbers.kicker':'07 · 数字与冷知识','numbers.title':'数字与冷知识','numbers.desc':'一些让两河流域从“远古”变得具体的尺度。',
+  'history.kicker':'08 · 历史泥板档案','history.title':'历史泥板档案','history.desc':'从乌鲁克城市革命到新巴比伦的蓝釉城门，再到波斯征服。',
+  'myth.kicker':'09 · 吉尔伽美什与创世神话','myth.title':'吉尔伽美什与创世神话','myth.desc':'两河流域最迷人的地方，是它把城市政治、神明意志与人的恐惧写成了文学。',
+  'book.hint':'拖动泥板左右滑动，或用按钮快速跳到最前/最后。',
+  'glossary.kicker':'10 · 术语表','glossary.title':'术语表','glossary.desc':'读两河流域时最常碰到的词。',
+  'faq.kicker':'11 · 常见误解','faq.title':'常见误解与问答','faq.desc':'把“巴别塔”“空中花园”“第一文明”这些说法放回历史语境。',
+  'sources.kicker':'12 · 资料来源','sources.title':'资料来源','sources.body':'<p>本页为科普型设计稿，年代与解释取通行概述口径。下面这些资料适合继续核对文物、年代、楔形文字、法典与博物馆藏品。</p><div class="source-grid"><a class="source-card" href="https://www.louvre.fr/en/the-code-of-hammurabi"><b>卢浮宫：汉谟拉比法典</b><span>石碑材质、高度、约公元前 1750 年、沙玛什授权浮雕与 282 条判例说明。</span></a><a class="source-card" href="https://collections.louvre.fr/en/ark%3A/53355/cl010174436"><b>卢浮宫藏品记录</b><span>法典石碑编号、尺寸、发现地苏萨、材质与铭文信息。</span></a><a class="source-card" href="https://www.britishmuseum.org/research/projects/making-cuneiform-tablets"><b>大英博物馆：楔形文字泥板</b><span>泥板制作、材料分析、尼尼微、尼姆鲁德和巴比伦泥板研究。</span></a><a class="source-card" href="https://www.arch.cam.ac.uk/about-us/mesopotamia/mesopotamia-history"><b>剑桥大学考古系：两河历史</b><span>两河流域主要历史阶段与区域背景。</span></a><a class="source-card" href="https://82nd-and-fifth.metmuseum.org/toah/ht/04/wam.html"><b>大都会艺术博物馆年表</b><span>古代近东艺术、城市、帝国和文物背景。</span></a><a class="source-card" href="https://www.penn.museum/about-collections/curatorial-sections/near-east-section"><b>宾夕法尼亚博物馆：近东馆藏</b><span>尼普尔、乌尔、王陵、楔形文字泥板与美索不达米亚藏品。</span></a><a class="source-card" href="https://babylonian-collection.yale.edu/"><b>耶鲁巴比伦馆藏</b><span>楔形文字、印章、吉尔伽美什、数学泥板与古代食谱等材料。</span></a><a class="source-card" href="https://www.loc.gov/collections/cuneiform-tablets/about-this-collection/rights-and-access/"><b>美国国会图书馆：楔形文字泥板</b><span>公共领域泥板藏品与引用说明。</span></a><a class="source-card" href="https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_Pythagoras/"><b>MacTutor 数学史：巴比伦与勾股数</b><span>圣安德鲁斯大学关于普林顿 322 号泥板与六十进制数学的详细说明。</span></a><a class="source-card" href="https://isaw.nyu.edu/exhibitions/before-pythagoras/items/plimpton-322/"><b>纽约大学古代世界研究所</b><span>“毕达哥拉斯之前”展览中对普林顿 322 号泥板的介绍。</span></a><a class="source-card" href="https://en.wikipedia.org/wiki/Meluhha"><b>美路哈（印度河流域）条目</b><span>狄尔蒙、马干与美路哈之间青铜时代海上贸易网络概述，用于交叉核对。</span></a></div>',
+  'footer.title':'两河流域文明全景','footer.body':'从河流、泥板、神庙塔、法典到史诗，把苏美尔、巴比伦与亚述放在同一条文明长河里阅读。','footer.explore':'继续探索','footer.linkLaw':'汉谟拉比法典','footer.linkHistory':'历史泥板档案','footer.linkMyth':'吉尔伽美什与创世神话','footer.linkSources':'资料来源','footer.audio':'声音与视觉','footer.note':'点击右上角喇叭开启河水、里拉琴、竖琴、芦笛、框鼓与铃音。音乐由浏览器实时合成，并参考古巴比伦调弦泥板与胡里安赞歌的音程氛围。','footer.credit':'教育型网页设计稿。图片含 AI 生成素材；历史信息以博物馆与大学资料为参考。','footer':'两河流域文明全景'
+},
+en:{
+  'nav.title':'Ancient Mesopotamia','nav.quick':'Route','nav.pantheon':'Gods','nav.cities':'Cities','nav.writing':'Cuneiform','nav.science':'Science','nav.map':'Map','nav.society':'Daily Life','nav.numbers':'Numbers','nav.history':'History','nav.myth':'Epic','nav.glossary':'Glossary','nav.faq':'FAQ',
+  'hero.title':'Ancient Mesopotamia','hero.sub':'Sumer · Babylon · Assyria','hero.tag':'Between the Tigris and Euphrates, cities, writing, law, epic and empire changed the scale of human life for the first time.','ui.scroll':'Scroll','ui.ai':'AI GENERATED',
+  'quick.kicker':'00 · Five-Minute Route','quick.title':'Mesopotamia in Five Minutes','quick.desc':'Follow this route first; the gods, cities, map and epics will click into place.',
+  'pantheon.kicker':'01 · The Pantheon','pantheon.title':'The Pantheon','pantheon.desc':'Mesopotamian myth is a layered tradition across Sumer, Akkad, Babylon and Assyria.',
+  'pantheon.lede':'Mesopotamian gods often carry paired names: Sumerian and Akkadian/Babylonian forms, such as <strong>Inanna / Ishtar</strong>, <strong>Utu / Shamash</strong>, and <strong>Enki / Ea</strong>. Cities had patron gods too: Uruk with Inanna, Nippur with Enlil, Babylon with Marduk, and Assyria with Ashur.',
+  'cities.kicker':'02 · Cities, Monuments & Artifacts','cities.title':'Cities, Monuments & Artifacts','cities.desc':'If ancient Egypt is pyramids, Mesopotamia is mudbrick ziggurats, cuneiform tablets and blue glazed gates.','cities.lede':'The city was not a backdrop but the engine of civilisation. Temples managed land and workshops, scribes recorded grain and labour, walls protected stores, and kings shaped power through law codes, reliefs and victory inscriptions.',
+  'writing.kicker':'03 · Cuneiform & Law','writing.title':'Cuneiform & Law','writing.desc':'From accounts to royal libraries, Mesopotamia pressed administration, literature and law into clay.','writing.lede':'Cuneiform began in temple accounting: sheep, grain, beer, labour and storage. It later wrote Sumerian, Akkadian, Hittite and more. Dried or fired tablets endure, so contracts, letters, omens, mathematics and epics survive in quantity.',
+  'hammurabi.kicker':'Feature · Code of Hammurabi','hammurabi.title':'The stele behind “Love Before BCE”','hammurabi.body1':'The Code of Hammurabi belongs to the Old Babylonian world of the 18th century BCE. At the top of the stele, the king stands before the sun god Shamash and receives symbols of rule; below, Akkadian cuneiform fills the stone. It is not the world’s first law code, but it is one of the best preserved and most visually memorable.','hammurabi.body2':'It places kingship, divine justice and daily life on one monument: debt, tenancy, trade, marriage, inheritance, injury, slavery and professional responsibility all become rules. Read it not only for harsh punishments, but for how a city-state imagined order, evidence, compensation and social rank.','hammurabi.song':'Jay Chou’s “Love Before BCE” made the name Hammurabi familiar to many listeners. This page does not quote the lyrics; it uses the song as a pop-culture doorway back to Babylon, the stele, cuneiform and the ancient idea of law.','hammurabi.caption':'Realistic stele image: black basalt, authority relief above, cuneiform columns below.','hammurabi.p1t':'Not the first law code','hammurabi.p1b':'Earlier traditions such as the Code of Ur-Nammu existed; Hammurabi matters for preservation, visibility and political symbolism.','hammurabi.p2t':'More than “eye for eye”','hammurabi.p2b':'The clauses cover prices, wages, rent, family, medicine and building responsibility, preserving a dense social record.','hammurabi.p3t':'Law as royal image','hammurabi.p3b':'The stele presents the king as a divinely authorised judge, turning law into a public political image.','hammurabi.p4t':'Read it carefully today','hammurabi.p4b':'It reflects a ranked society, not modern equality before law; that makes it useful for comparing ancient and modern legal ideas.',
+  'science.kicker':'04 · Numbers, Astronomy & Legacy','science.title':'Numbers, Astronomy & Legacy','science.desc':'Clay held more than stories — it held equations, star charts and prescriptions. Mesopotamia was among the first places to quantify nature.','science.lede':'Mesopotamia counted and measured in <strong>base 60 (sexagesimal)</strong> rather than base 10 — a system still alive in our clocks and the 360 degrees of a circle. Scribal schools (<strong>edubba, the “tablet house”</strong>) drilled students on multiplication tables, squares, and even Pythagorean triples: the famous tablet Plimpton 322 (c. 1800 BCE) lists a set of Pythagorean number triples over a thousand years before Pythagoras.',
+  'map.kicker':'05 · The Two Rivers Map','map.title':'Map of the Two Rivers','map.desc':'Tap the gold dots to see how Uruk, Ur, Nippur, Babylon, Assur and Nineveh sit along the river world.',
+  'society.kicker':'06 · Daily Life & Society','society.title':'Daily Life & Society','society.desc':'Beneath temple and throne — how did ordinary people eat, marry, work and stand before the law?','society.lede':'Hammurabi’s Code roughly sorted residents into three tiers: <strong>awīlum (free persons)</strong>, <strong>muškēnum (dependent commoners)</strong> and <strong>wardum (enslaved people)</strong> — the same injury carries different penalties depending on status, making the code one of the most direct sources for ancient social stratification.',
+  'numbers.kicker':'07 · By the Numbers','numbers.title':'By the Numbers','numbers.desc':'Scales that make Mesopotamia feel less abstract.',
+  'history.kicker':'08 · Clay Tablet Archive','history.title':'Clay Tablet Archive','history.desc':'From the Uruk urban revolution to Neo-Babylonian blue gates and Persian conquest.',
+  'myth.kicker':'09 · Gilgamesh & Creation','myth.title':'Gilgamesh & Creation','myth.desc':'Mesopotamian literature turns city politics, divine will and human fear into story.',
+  'book.hint':'Swipe the clay tablet, or jump straight to the first or last page.',
+  'glossary.kicker':'10 · Glossary','glossary.title':'Glossary','glossary.desc':'Terms you meet constantly when reading Mesopotamia.',
+  'faq.kicker':'11 · Myths Busted','faq.title':'Myths Busted','faq.desc':'Putting Babel, the Hanging Gardens and “first civilisation” back into context.',
+  'sources.kicker':'12 · Sources','sources.title':'Sources','sources.body':'<p>This educational design draft uses standard summary chronologies. These references are useful for checking artifacts, dates, cuneiform, law and museum collections.</p><div class="source-grid"><a class="source-card" href="https://www.louvre.fr/en/the-code-of-hammurabi"><b>Louvre: Code of Hammurabi</b><span>Basalt stele, around 1750 BCE, Shamash relief and 282 legal judgements.</span></a><a class="source-card" href="https://collections.louvre.fr/en/ark%3A/53355/cl010174436"><b>Louvre Collections Record</b><span>Object number, dimensions, Susa discovery, material and inscription details.</span></a><a class="source-card" href="https://www.britishmuseum.org/research/projects/making-cuneiform-tablets"><b>British Museum: Cuneiform Tablets</b><span>Tablet making, material analysis and evidence from Nineveh, Nimrud and Babylon.</span></a><a class="source-card" href="https://www.arch.cam.ac.uk/about-us/mesopotamia/mesopotamia-history"><b>Cambridge Archaeology</b><span>Historical overview of Mesopotamia and its major phases.</span></a><a class="source-card" href="https://82nd-and-fifth.metmuseum.org/toah/ht/04/wam.html"><b>The Met Heilbrunn Timeline</b><span>Ancient Near Eastern art, cities, empires and artifact context.</span></a><a class="source-card" href="https://www.penn.museum/about-collections/curatorial-sections/near-east-section"><b>Penn Museum: Near East</b><span>Nippur, Ur, royal tombs, cuneiform tablets and Mesopotamian collections.</span></a><a class="source-card" href="https://babylonian-collection.yale.edu/"><b>Yale Babylonian Collection</b><span>Cuneiform tablets, seals, Gilgamesh, mathematical tablets and ancient recipes.</span></a><a class="source-card" href="https://www.loc.gov/collections/cuneiform-tablets/about-this-collection/rights-and-access/"><b>Library of Congress Cuneiform Tablets</b><span>Public-domain tablet collection and citation guidance.</span></a><a class="source-card" href="https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_Pythagoras/"><b>MacTutor: Babylonian Pythagoras</b><span>University of St Andrews overview of Plimpton 322 and sexagesimal mathematics.</span></a><a class="source-card" href="https://isaw.nyu.edu/exhibitions/before-pythagoras/items/plimpton-322/"><b>NYU ISAW: Before Pythagoras</b><span>Exhibition page on the Plimpton 322 tablet and Old Babylonian mathematics.</span></a><a class="source-card" href="https://en.wikipedia.org/wiki/Meluhha"><b>Meluhha (Indus Valley) overview</b><span>Cross-reference for the Dilmun–Magan–Meluhha Bronze Age trade network.</span></a></div>',
+  'footer.title':'Ancient Mesopotamia','footer.body':'Read Sumer, Babylon and Assyria through rivers, tablets, ziggurats, law and epic.','footer.explore':'Explore','footer.linkLaw':'Code of Hammurabi','footer.linkHistory':'Clay Tablet Archive','footer.linkMyth':'Gilgamesh & Creation','footer.linkSources':'Sources','footer.audio':'Sound & Visuals','footer.note':'Tap the speaker for river water, lyre, harp, reed pipe, frame drum and bells. The live browser score draws on the interval atmosphere of Babylonian tuning tablets and the Hurrian hymns.','footer.credit':'Educational web design draft. Images include AI-generated assets; historical notes use museum and university references.','footer':'Ancient Mesopotamia'
+}};
+var ICON={
+temple:'<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 40h36M9 40V22l15-10 15 10v18"/><path d="M14 24h20M16 29h16M18 34h12"/><path d="M24 12V6"/></svg>',
+star:'<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M24 5l4.8 13.2L42 23l-13.2 4.8L24 41l-4.8-13.2L6 23l13.2-4.8L24 5Z"/></svg>',
+wave:'<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 30c5-8 9 8 14 0s9 8 14 0 6-1 10 0"/><path d="M7 20c5-8 9 8 14 0s9 8 14 0"/></svg>',
+tablet:'<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M13 7h22l4 5v29H9V12l4-5Z"/><path d="M17 18h14M17 24h18M17 30h13" opacity=".7"/></svg>',
+gate:'<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M7 40V10h34v30"/><path d="M17 40V26a7 7 0 0 1 14 0v14"/><path d="M12 16h24M12 22h8M28 22h8"/></svg>',
+wing:'<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M24 31c-7-12-14-17-20-15 2 12 9 19 20 20 11-1 18-8 20-20-6-2-13 3-20 15Z"/><path d="M24 12v24M10 20l12 7M38 20l-12 7"/></svg>',
+crown:'<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 36h30l-3-20-8 10-4-15-4 15-8-10-3 20Z"/><path d="M12 40h24"/></svg>',
+sun:'<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="24" cy="24" r="8"/><path d="M24 4v8M24 36v8M4 24h8M36 24h8M9.8 9.8l5.6 5.6M32.6 32.6l5.6 5.6M38.2 9.8l-5.6 5.6M15.4 32.6l-5.6 5.6"/></svg>',
+lion:'<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M10 33c8 7 20 7 28 0V20c-5-9-23-9-28 0v13Z"/><path d="M18 24h.01M30 24h.01M20 32c3 2 5 2 8 0"/><path d="M13 17l-5-5M35 17l5-5"/></svg>',
+reed:'<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M13 42V7M24 42V11M35 42V5"/><path d="M13 13c-5 2-7 6-6 11 5-2 7-6 6-11ZM24 17c-5 2-7 6-6 11 5-2 7-6 6-11ZM35 11c5 2 7 6 6 11-5-2-7-6-6-11Z"/></svg>'
+};
+var heroStats=[
+  {v:'c. 3400',k:{zh:'年前后楔形文字萌芽',en:'BCE early writing'}},
+  {v:'2',k:{zh:'条河塑造灌溉世界',en:'rivers shaped irrigation'}},
+  {v:'5+',k:{zh:'个核心文明阶段',en:'major cultural phases'}},
+  {v:'12',k:{zh:'位重点神祇',en:'major deities'}}
+];
+var indexItems=[
+  ['#pantheon','神祇','Gods','star'],['#cities','城市','Cities','temple'],['#writing','文字','Writing','tablet'],['#science','科学','Science','sun'],['#map','地图','Map','wave'],['#society','生活','Daily Life','gate'],['#history','历史','History','crown'],['#myth','史诗','Epic','reed']
+];
+var quick=[
+  {n:'01',t:{zh:'先有城市',en:'Cities First'},d:{zh:'乌鲁克、乌尔、尼普尔等城邦把神庙、仓储、工坊和政治集中起来。',en:'Uruk, Ur and Nippur concentrated temples, stores, workshops and politics.'},href:'#cities'},
+  {n:'02',t:{zh:'文字从账本来',en:'Writing Began as Accounts'},d:{zh:'楔形文字先记录粮食、牲畜和劳役，后来才写史诗、法律与天文。',en:'Cuneiform first tracked grain, animals and labour, then epics, law and astronomy.'},href:'#writing'},
+  {n:'03',t:{zh:'神与城市绑定',en:'Gods Had Cities'},d:{zh:'每座大城都有主神，宗教、经济与王权很难分开。',en:'Each great city had a patron god; religion, economy and kingship intertwined.'},href:'#pantheon'},
+  {n:'04',t:{zh:'帝国轮流接管',en:'Empires Took Turns'},d:{zh:'阿卡德、巴比伦、亚述、新巴比伦不断重写区域秩序。',en:'Akkad, Babylon, Assyria and Neo-Babylon reshaped the region repeatedly.'},href:'#history'},
+  {n:'05',t:{zh:'故事很早成熟',en:'Story Matured Early'},d:{zh:'吉尔伽美什史诗已经在追问友谊、死亡、名声与人的界限。',en:'Gilgamesh already asks about friendship, death, fame and human limits.'},href:'#myth'}
+];
+var gods=[
+{cat:'cosmos',n:{zh:'安努',en:'Anu'},l:'Anu',role:{zh:'天空与神圣权威',en:'Sky and divine authority'},city:'Uruk',s:'star',d:{zh:'最高天神，常被视为众神权威的源头。许多神虽然更活跃，但合法性仍要追溯到安努。',en:'The high sky god and source of divine authority. Other gods may act more visibly, but legitimacy often traces back to Anu.'},a:[['领域','天空、王权授权'],['符号','角冠、星天'],['关联城市','乌鲁克']]},
+{cat:'cosmos',n:{zh:'恩利尔',en:'Enlil'},l:'Enlil',role:{zh:'风、命令与王权',en:'Wind, command and kingship'},city:'Nippur',s:'temple',d:{zh:'尼普尔主神，掌握“命运牌”。在早期神话中，他的命令决定天地秩序与王权归属。',en:'Patron of Nippur, holder of the tablets of destiny; his command defines cosmic order and kingship.'},a:[['领域','风、命令、命运'],['圣所','尼普尔 Ekur'],['气质','严厉的秩序']]},
+{cat:'cosmos',n:{zh:'恩基 / 埃阿',en:'Enki / Ea'},l:'Enki / Ea',role:{zh:'深水、智慧与创造',en:'Deep waters, wisdom and creation'},city:'Eridu',s:'wave',d:{zh:'与地下淡水 Abzu 相连，是智慧、工艺、魔法和创造的神。许多神话里他更像人类的保护者。',en:'Linked to the freshwater Abzu, god of wisdom, craft, magic and creation; often the clever protector of humankind.'},a:[['领域','水、智慧、工艺'],['圣所','埃利都'],['符号','流水、鱼、山羊鱼']]},
+{cat:'city',n:{zh:'伊南娜 / 伊什塔尔',en:'Inanna / Ishtar'},l:'Inanna / Ishtar',role:{zh:'爱、战争与金星',en:'Love, war and Venus'},city:'Uruk',s:'star',d:{zh:'两河流域最耀眼的女神之一，既掌管欲望与丰饶，也掌管战争与王权魅力。她的“冥界下降”是核心神话。',en:'One of the brightest goddesses: desire and fertility, but also war and royal charisma. Her descent to the underworld is central.'},a:[['领域','爱、战争、金星'],['符号','八角星、狮子'],['城市','乌鲁克']]},
+{cat:'city',n:{zh:'马尔杜克',en:'Marduk'},l:'Marduk',role:{zh:'巴比伦主神与秩序',en:'Babylonian lord of order'},city:'Babylon',s:'crown',d:{zh:'巴比伦崛起后被抬升为众神之王。在《埃努玛·埃利什》中，他击败提亚马特并安排宇宙秩序。',en:'Raised with Babylon’s rise. In Enuma Elish he defeats Tiamat and organises the cosmos.'},a:[['领域','王权、秩序、魔法'],['圣物','锄、蛇龙'],['城市','巴比伦']]},
+{cat:'city',n:{zh:'阿舒尔',en:'Ashur'},l:'Ashur',role:{zh:'亚述国家神',en:'National god of Assyria'},city:'Assur',s:'wing',d:{zh:'亚述国家身份的神格化。亚述扩张常被描述为执行阿舒尔的命令。',en:'The divine identity of Assyria; imperial expansion is often cast as carrying out Ashur’s command.'},a:[['领域','帝国、战争、王权'],['符号','翼日轮'],['城市','亚述城']]},
+{cat:'light',n:{zh:'乌图 / 沙玛什',en:'Utu / Shamash'},l:'Utu / Shamash',role:{zh:'太阳与正义',en:'Sun and justice'},city:'Sippar · Larsa',s:'sun',d:{zh:'太阳神看见一切，因此也是司法与真相之神。汉谟拉比法典石碑上，国王从沙玛什面前接受权威。',en:'The sun sees everything, so Shamash is justice and truth. On Hammurabi’s stele, royal authority stands before him.'},a:[['领域','太阳、法律、真相'],['符号','太阳盘、锯齿光芒'],['城市','西帕尔、拉尔萨']]},
+{cat:'light',n:{zh:'南纳 / 辛',en:'Nanna / Sin'},l:'Nanna / Sin',role:{zh:'月亮与时间',en:'Moon and time'},city:'Ur · Harran',s:'star',d:{zh:'乌尔的主神之一，月相帮助组织历法、祭仪与时间感。他也是伊南娜/伊什塔尔的父亲。',en:'Major god of Ur; moon phases structure calendars, ritual and time. Father of Inanna/Ishtar.'},a:[['领域','月亮、历法'],['符号','新月'],['城市','乌尔、哈兰']]},
+{cat:'underworld',n:{zh:'埃列什基伽勒',en:'Ereshkigal'},l:'Ereshkigal',role:{zh:'冥界女王',en:'Queen of the underworld'},city:'Kutha',s:'gate',d:{zh:'冥界 Kur / Irkalla 的统治者。她不是邪恶女神，而是死亡秩序不可绕开的主权。',en:'Queen of Kur/Irkalla. Not evil, but the inescapable sovereignty of death.'},a:[['领域','冥界、死亡秩序'],['神话','伊南娜下降冥界'],['气质','冷峻、不可谈判']]},
+{cat:'underworld',n:{zh:'内尔伽勒',en:'Nergal'},l:'Nergal',role:{zh:'瘟疫、战争与冥界',en:'Plague, war and the underworld'},city:'Kutha',s:'lion',d:{zh:'带有炎热、毁灭、疫病与战场的气质，后来也与冥界统治联系紧密。',en:'A god of heat, destruction, disease and battle, later closely tied to underworld rule.'},a:[['领域','瘟疫、战争、冥界'],['城市','库塔'],['视觉','狮性、火热']]},
+{cat:'chaos',n:{zh:'提亚马特',en:'Tiamat'},l:'Tiamat',role:{zh:'原初海洋与混沌',en:'Primordial sea and chaos'},city:'Mythic',s:'wave',d:{zh:'《埃努玛·埃利什》中的原初海水/混沌母体。马尔杜克击败她后，以其身体建立天地。',en:'The primordial sea in Enuma Elish. Marduk defeats her and fashions heaven and earth from her body.'},a:[['领域','原初海洋、混沌'],['文本','埃努玛·埃利什'],['对手','马尔杜克']]},
+{cat:'chaos',n:{zh:'帕祖祖',en:'Pazuzu'},l:'Pazuzu',role:{zh:'风魔与驱邪护符',en:'Wind demon and apotropaic power'},city:'Amulet tradition',s:'wing',d:{zh:'他本身可怕，却常被用来抵御更危险的恶灵，尤其与保护孕妇和婴儿的护符传统相关。',en:'Terrifying himself, yet used to repel worse spirits, especially in protective amulet traditions around mothers and infants.'},a:[['领域','恶风、驱邪'],['类型','护符性神魔'],['视觉','翼、爪、猛兽面']]},
+];
+var cats={all:{zh:'全部',en:'All'},cosmos:{zh:'宇宙秩序',en:'Cosmos'},city:{zh:'城市主神',en:'City Gods'},light:{zh:'天体与法律',en:'Light & Law'},underworld:{zh:'冥界',en:'Underworld'},chaos:{zh:'混沌与驱邪',en:'Chaos'}};
+var cities=[
+{n:{zh:'乌鲁克',en:'Uruk'},l:'c. 4000–3000 BC',i:'temple',d:{zh:'城市革命的代表，神庙、行政、贸易与书写在这里急速扩大。吉尔伽美什传统也属于乌鲁克。',en:'The emblem of the urban revolution: temple, administration, trade and writing expanded dramatically here. Gilgamesh belongs to Uruk tradition.'},f:{zh:'常被视为世界最早的大城市之一。',en:'Often treated as one of the world’s first great cities.'}},
+{n:{zh:'两河贸易与河船',en:'River Trade & Boats'},l:'Tigris · Euphrates · Persian Gulf',i:'wave',d:{zh:'河道不仅灌溉农田，也是城市之间运输谷物、芦苇、木材、铜与奢侈品的主干。船只把内陆城市与波斯湾贸易网络连接起来。',en:'The rivers irrigated fields and moved grain, reeds, timber, copper and luxuries between cities, linking inland settlements to Persian Gulf trade.'},f:{zh:'缺少石材、金属与优质木材，使长途贸易成为城市生存的一部分。',en:'Scarcity of stone, metal and fine timber made long-distance exchange essential.'}},
+{n:{zh:'乌尔大金字形神塔',en:'Great Ziggurat of Ur'},l:'Ur · Nanna/Sin',i:'temple',d:{zh:'阶梯状泥砖神庙塔，核心是宗教建筑，也是城市天际线的权力标志。',en:'A stepped mudbrick temple tower: religious architecture and the skyline of civic power.'},f:{zh:'神庙塔不是陵墓，而是神明居所的高台。',en:'A ziggurat is not a tomb, but a raised platform for a god’s dwelling.'}},
+{n:{zh:'巴比伦与伊什塔尔门',en:'Babylon & Ishtar Gate'},l:'Neo-Babylonian',i:'gate',d:{zh:'蓝色琉璃砖、狮子与龙形神兽构成新巴比伦最鲜明的视觉记忆。',en:'Blue glazed brick, lions and dragon creatures define the Neo-Babylonian visual memory.'},f:{zh:'今天柏林佩加蒙博物馆的复原门来自原件砖块重组。',en:'The Berlin reconstruction uses original glazed bricks.'}},
+{n:{zh:'亚述宫殿浮雕',en:'Assyrian Palace Reliefs'},l:'Nineveh · Nimrud · Khorsabad',i:'wing',d:{zh:'亚述王宫用长篇浮雕叙述战争、狩猎、贡赋与王权，像石头上的国家宣传片。',en:'Assyrian palaces narrated war, hunting, tribute and kingship in long relief cycles: state media in stone.'},f:{zh:'拉玛苏通常守在宫门，既威慑又保护。',en:'Lamassu guarded gates, intimidating and protecting at once.'}},
+{n:{zh:'乌尔王陵',en:'Royal Tombs of Ur'},l:'c. 2600–2400 BCE',i:'crown',d:{zh:'王陵出土金器、青金石、乐器、车辆与随葬者，显示早王朝时期乌尔精密的工艺、远距离贸易和森严的社会等级。',en:'Goldwork, lapis, instruments, vehicles and attendants reveal Ur’s refined craft, long-distance trade and steep social hierarchy.'},f:{zh:'著名的“乌尔军旗”和牛首竖琴都来自这组墓葬。',en:'The Standard of Ur and bull-headed lyres came from this cemetery.'}},
+{n:{zh:'亚述巴尼拔泥板图书馆',en:'Tablet Library of Ashurbanipal'},l:'Nineveh · 7th century BCE',i:'tablet',d:{zh:'尼尼微王室档案收集了数以万计的楔形文字泥板与碎片，包括《吉尔伽美什史诗》的关键版本、占卜文书、词表和王室书信。',en:'Nineveh’s royal archive gathered tens of thousands of tablets and fragments, including key Gilgamesh texts, omens, lexical lists and royal letters.'},f:{zh:'这里的“书”是可以拿在手中的泥板，而不是装订纸页。',en:'Its books were hand-held clay tablets, not bound paper pages.'}},
+{n:{zh:'滚筒印章',en:'Cylinder Seals'},l:'Identity · Contract · Authority',i:'reed',d:{zh:'小型石质圆柱刻有神宴、祭祀、英雄与动物纹样，在湿泥上滚动就会形成连续图像，用来签署契约、封闭容器并证明身份。',en:'Small carved stone cylinders rolled continuous scenes of gods, ritual, heroes and animals into wet clay to sign contracts, seal containers and prove identity.'},f:{zh:'它既像印章，也像一段可以反复播放的微型图像叙事。',en:'It functioned as both signature and repeatable miniature narrative.'}}
+];
+var writingItems=[
+{n:{zh:'楔形文字',en:'Cuneiform'},l:{zh:'芦苇笔压出的楔痕',en:'Wedge marks from a reed stylus'},i:'tablet',d:{zh:'书写者用削尖芦苇在湿泥上压出楔形笔画。它不是一种语言，而是一套书写技术。',en:'A reed stylus pressed wedge-shaped strokes into wet clay. It is a writing technology, not one language.'},f:{zh:'同一文字系统可用于苏美尔语、阿卡德语、赫梯语等。',en:'The same system could write Sumerian, Akkadian, Hittite and more.'}},
+{n:{zh:'书记员',en:'Scribes'},l:{zh:'文明的后台系统',en:'The backend of civilisation'},i:'reed',d:{zh:'书记员掌握税收、仓储、契约、天文、占卜与宫廷通信，是城市复杂化的关键职业。',en:'Scribes ran taxation, storage, contracts, astronomy, divination and court correspondence.'},f:{zh:'泥板学校会让学生反复抄写词表。',en:'Tablet schools drilled students with lexical lists.'}},
+{n:{zh:'六十进制',en:'Base-60 Mathematics'},l:{zh:'时间与角度的遗产',en:'A legacy in time and angles'},i:'star',d:{zh:'两河流域数学高度发展，六十进制传统影响到今天的 60 秒、60 分钟与 360 度。',en:'Mesopotamian mathematics developed strongly; base-60 survives in seconds, minutes and 360 degrees.'},f:{zh:'这不是现代巧合，而是深远的制度遗产。',en:'Not coincidence, but a long institutional legacy.'}}
+];
+var lawRows=[
+  [{zh:'乌尔纳姆法典',en:'Code of Ur-Nammu'},{zh:'更早的苏美尔法典传统，强调赔偿与罚金。',en:'An earlier Sumerian law tradition, often framed around compensation and fines.'},{zh:'乌尔第三王朝',en:'Third Dynasty of Ur'}],
+  [{zh:'汉谟拉比法典',en:'Code of Hammurabi'},{zh:'以“以眼还眼”等原则闻名，也显示阶层、财产、家庭和商业秩序。',en:'Famous for “eye for eye” formulas, but also about class, property, family and commerce.'},{zh:'古巴比伦',en:'Old Babylonian'}],
+  [{zh:'中亚述法律',en:'Middle Assyrian Laws'},{zh:'更严厉，特别能看出性别、家族与国家暴力的法律逻辑。',en:'Harsher, revealing legal logic around gender, family and state violence.'},{zh:'亚述',en:'Assyria'}]
+];
+var numeralGlyphs=[
+  {g:'𒁹',v:'1',l:{zh:'一个竖楔',en:'one unit wedge'}},
+  {g:'𒁹𒁹𒁹𒁹𒁹',v:'5',l:{zh:'五个竖楔并排',en:'five unit wedges'}},
+  {g:'𒌋',v:'10',l:{zh:'一个角楔',en:'one corner wedge'}},
+  {g:'𒌋𒌋𒌋',v:'30',l:{zh:'三个角楔',en:'three corner wedges'}},
+  {g:'𒌋𒌋𒌋𒌋𒌋',v:'50',l:{zh:'五个角楔',en:'five corner wedges'}},
+  {g:'𒁹',v:'60',l:{zh:'进位后重用“1”的符号',en:'symbol for 1, reused a place up'}}
+];
+var scienceItems=[
+{n:{zh:'六十进制',en:'Sexagesimal System'},l:{zh:'以 60 为基数的记数法',en:'Counting in base 60'},i:'star',d:{zh:'两河流域数学并用十进制与六十进制：一般数量用十进，度量、时间与角度常用六十进。这直接遗留到今天：一小时 60 分钟、一分钟 60 秒、一圆周 360 度。',en:'Mesopotamian math mixed base-10 with base-60: general counting used tens, while measures, time and angles often used sixty. This is why an hour has 60 minutes, a minute 60 seconds, and a circle 360 degrees today.'},f:{zh:'60 之所以好用，是因为能被 2、3、4、5、6、10、12、15、20、30 整除。',en:'60 works well because it divides evenly by 2, 3, 4, 5, 6, 10, 12, 15, 20 and 30.'}},
+{n:{zh:'普林顿 322 号泥板',en:'Plimpton 322'},l:{zh:'约公元前 1800 年 · 古巴比伦',en:'c. 1800 BCE · Old Babylonian'},i:'tablet',d:{zh:'这块小泥板列出一组满足勾股定理的整数三元组（如 3-4-5 的放大版本），显示古巴比伦书记员已掌握相当高级的数论技巧，比希腊的毕达哥拉斯早了一千多年。',en:'This small tablet lists integer triples satisfying the Pythagorean relationship (scaled versions of 3-4-5 and similar), showing Old Babylonian scribes already handled advanced number theory over a millennium before Pythagoras.'},f:{zh:'现藏于哥伦比亚大学，学界至今仍在讨论它的确切用途。',en:'Now at Columbia University; scholars still debate its exact purpose.'}},
+{n:{zh:'MUL.APIN 星表',en:'MUL.APIN Star Catalogue'},l:{zh:'约公元前 1000 年整理成型',en:'Compiled by c. 1000 BCE'},i:'sun',d:{zh:'这份两块泥板组成的天文纲要记录恒星、行星运行与季节历法的对应关系，是现存最完整的巴比伦天文学纲要之一，为后来更精密的天文日志打下基础。',en:'This two-tablet astronomical compendium tracks stars, planetary motion and the calendar, one of the fullest surviving Babylonian astronomical summaries and a foundation for the more precise astronomical diaries that followed.'},f:{zh:'巴比伦天文学家后来还系统记录日月食，用于长期预测。',en:'Babylonian astronomers later logged eclipses systematically for long-range prediction.'}},
+{n:{zh:'黄道十二宫的起点',en:'Birthplace of the Zodiac'},l:{zh:'约公元前 5 世纪 · 新巴比伦/波斯时期',en:'c. 5th century BCE · Late Babylonian'},i:'star',d:{zh:'巴比伦天文学家把黄道均分为 12 个 30 度的“星座”区段，用来记录行星位置，这套体系后来经由希腊传入西方占星与天文传统。',en:'Babylonian astronomers divided the ecliptic into twelve 30-degree segments to track planetary position; the scheme later passed through Greek astronomy into Western astrology and astronomy.'},f:{zh:'现代占星术的十二星座，字面上的“发明地”就在两河流域。',en:'The modern twelve star signs are, quite literally, invented here.'}},
+{n:{zh:'医学泥板',en:'Medical Tablets'},l:{zh:'诊断手册 · 亚述巴尼拔图书馆等',en:'Diagnostic handbooks · Ashurbanipal’s library and others'},i:'reed',d:{zh:'两河流域医生（asû）与驱魔祭司（āšipu）分工合作：前者用草药、绷带与手术处理身体症状，后者处理被认为与神怒或恶灵相关的病因。诊断手册按“如果……那么……”的格式罗列症状与预后。',en:'Physicians (asû) and exorcist-healers (āšipu) worked side by side: the former used herbs, bandages and minor surgery, the latter addressed causes linked to divine anger or demons. Diagnostic handbooks list symptoms and prognoses in an “if… then…” format.'},f:{zh:'不少草药配方至今仍能在现代药理学里找到对应成分。',en:'Some herbal recipes still correspond to active ingredients recognised in modern pharmacology.'}},
+{n:{zh:'工程与测量',en:'Engineering & Surveying'},l:{zh:'运河、堤坝与地籍图',en:'Canals, levees and cadastral maps'},i:'wave',d:{zh:'维持灌溉网络需要精确的土地测量与水位计算，书记员留下大量运河维护记录、土地面积计算题和最早的城市地图之一——公元前约 1500 年的尼普尔泥板地图。',en:'Sustaining the irrigation network required precise land survey and water-level calculation; scribes left extensive canal-maintenance records, area problems, and one of the earliest city maps, the Nippur tablet map (c. 1500 BCE).'},f:{zh:'尼普尔地图泥板现藏宾夕法尼亚大学博物馆。',en:'The Nippur map tablet is held at the Penn Museum.'}}
+];
+var societyItems=[
+{n:{zh:'社会三等级',en:'Three Legal Tiers'},l:{zh:'awīlum · muškēnum · wardum',en:'awīlum · muškēnum · wardum'},i:'crown',d:{zh:'汉谟拉比法典按身份分层量刑：自由人之间的伤害赔偿最重，对依附平民次之，对奴隶的赔偿则付给主人而非本人。这套等级制度提醒我们，“法律面前人人平等”并非古代社会的默认设定。',en:'Hammurabi’s Code scales penalties by status: harming a free person costs most, a dependent commoner less, and compensation for an enslaved person is paid to the owner, not the person harmed. It is a reminder that equality before the law was not the ancient default.'},f:{zh:'奴隶身份并非世袭死局：因债务为奴通常有法定年限（法典规定三年后释放）。',en:'Enslavement was not always permanent: those enslaved for debt were often freed after a set term (the code specifies three years).'}},
+{n:{zh:'婚姻与女性',en:'Marriage & Women'},l:{zh:'嫁妆、契约与经商权',en:'Dowries, contracts and business rights'},i:'wing',d:{zh:'婚姻通常由书面契约确立，女方带来嫁妆并保有一定财产权；部分女性担任女祭司、酿酒商或独立经商者，古亚述商人档案里甚至有女性独立签订长途贸易合同的记录。但整体而言，父权与男性监护权仍是社会主轴。',en:'Marriage was usually established by written contract; a wife brought a dowry and retained certain property rights. Some women served as priestesses, brewers or independent traders — Old Assyrian merchant archives even record women signing long-distance trade contracts on their own. Still, patriarchal guardianship remained the dominant structure.'},f:{zh:'离婚与继承规则在不同法典与时期差异很大，不能一概而论。',en:'Divorce and inheritance rules varied a great deal across codes and periods.'}},
+{n:{zh:'面包与啤酒',en:'Bread & Beer'},l:{zh:'大麦经济的两种产物',en:'Two products of the barley economy'},i:'wave',d:{zh:'大麦是两河流域的主粮，磨成面粉烤成面包，也发酵成啤酒——啤酒是当时最普遍的日常饮料（因水质问题常比生水更安全），配给记录里工人的口粮经常直接以啤酒和面包计量。',en:'Barley was the staple grain: milled into bread, and brewed into beer, the era’s everyday drink (often safer than untreated water). Ration texts frequently measure a worker’s pay directly in loaves and jars of beer.'},f:{zh:'苏美尔的《宁卡西赞歌》其实是一份押韵的啤酒配方。',en:'The Sumerian “Hymn to Ninkasi” doubles as a rhymed beer recipe.'}},
+{n:{zh:'长途贸易网络',en:'Long-Distance Trade'},l:{zh:'狄尔蒙、马干、美路哈',en:'Dilmun, Magan, Meluhha'},i:'gate',d:{zh:'两河流域缺乏木材、金属和宝石，必须通过贸易换取：经波斯湾的狄尔蒙（巴林一带）、马干（阿曼一带）取得铜料，经美路哈（印度河流域文明）取得青金石、玛瑙与红玉髓等奇珍。',en:'Mesopotamia lacked timber, metal and gemstones, so it traded for them: copper came via Dilmun (roughly Bahrain) and Magan (roughly Oman) through the Persian Gulf, while lapis lazuli, carnelian and other luxuries arrived from Meluhha, the Indus Valley civilisation.'},f:{zh:'乌尔王陵出土的青金石饰品，最终原料多来自今天阿富汗东北部。',en:'Lapis lazuli found in the Royal Tombs of Ur ultimately traces back to sources in what is now northeastern Afghanistan.'}},
+{n:{zh:'灌溉农业',en:'Irrigation Farming'},l:{zh:'水渠、堤坝与轮作',en:'Canals, levees and rotation'},i:'wave',d:{zh:'南部两河流域降雨稀少，全靠人工水渠引底格里斯河与幼发拉底河灌溉。过度灌溉带来土壤盐碱化，据泥板记载，苏美尔晚期小麦逐渐被更耐盐的大麦取代——这是已知最早的人为生态危机记录之一。',en:'Southern Mesopotamia had little rainfall, so canals drew on the Tigris and Euphrates for irrigation. Over-irrigation caused salinisation; tablets record wheat yields giving way to more salt-tolerant barley in later Sumerian times — one of the earliest documented human-made ecological crises.'},f:{zh:'这也是为什么大麦而非小麦成了两河流域的主粮。',en:'This is one reason barley, not wheat, became the regional staple.'}},
+{n:{zh:'泥板学校',en:'The Tablet House'},l:{zh:'edubba · 书记员的训练所',en:'edubba, where scribes trained'},i:'reed',d:{zh:'成为书记员要从抄写词表、数字表开始，反复练习多年，学生留下不少抱怨作业繁重、被老师体罚的泥板“作文”，让两千年前的课堂感觉出奇熟悉。',en:'Training as a scribe began with copying word-lists and number-tables for years on end. Surviving student tablets complain about heavy homework and strict teachers — making an ancient classroom feel oddly familiar.'},f:{zh:'一篇著名的苏美尔文本《学校生活》就在吐槽被老师用棍子打手心。',en:'A well-known Sumerian text, “School Days,” grumbles about being caned across the palm.'}}
+];
+var mapSites=[
+{id:'uruk',x:210,y:420,n:{zh:'乌鲁克',en:'Uruk'},t:{zh:'城市革命与吉尔伽美什',en:'Urban revolution and Gilgamesh'},d:{zh:'乌鲁克是早期城市化最重要的代表之一，神庙、行政和书写在这里形成巨大规模。',en:'Uruk is one of the great examples of early urbanism, with temple, administration and writing at scale.'}},
+{id:'ur',x:190,y:475,n:{zh:'乌尔',en:'Ur'},t:{zh:'月神之城与神庙塔',en:'Moon god city and ziggurat'},d:{zh:'乌尔是南部重要城邦，月神南纳/辛的崇拜中心，乌尔大金字形神塔是其标志。',en:'Ur was a major southern city and centre of Nanna/Sin; its ziggurat is iconic.'}},
+{id:'nippur',x:232,y:360,n:{zh:'尼普尔',en:'Nippur'},t:{zh:'恩利尔圣城',en:'Holy city of Enlil'},d:{zh:'尼普尔长期拥有宗教权威，恩利尔的神庙使它在政治分裂时仍具象征中心地位。',en:'Nippur held religious authority through Enlil’s temple, retaining symbolic weight even amid political division.'}},
+{id:'babylon',x:258,y:320,n:{zh:'巴比伦',en:'Babylon'},t:{zh:'马尔杜克与蓝釉城门',en:'Marduk and blue glazed gates'},d:{zh:'巴比伦在古巴比伦与新巴比伦时期成为区域想象的核心，马尔杜克随之上升。',en:'Babylon became central in Old and Neo-Babylonian periods, elevating Marduk with it.'}},
+{id:'assur',x:350,y:205,n:{zh:'亚述城',en:'Assur'},t:{zh:'亚述国家神之城',en:'City of the Assyrian national god'},d:{zh:'亚述城是阿舒尔神的中心，后来亚述帝国的名字也来自这里。',en:'Assur was the cult centre of Ashur; the Assyrian state took its name from it.'}},
+{id:'nineveh',x:386,y:150,n:{zh:'尼尼微',en:'Nineveh'},t:{zh:'亚述巴尼拔图书馆',en:'Library of Ashurbanipal'},d:{zh:'尼尼微是新亚述晚期都城之一，王室图书馆保存了大量楔形文字文献。',en:'Nineveh was a late Neo-Assyrian capital whose royal library preserved vast cuneiform collections.'}}
+];
+var numbers=[
+{n:{zh:'“两河之间”',en:'Between Two Rivers'},l:{zh:'Tigris + Euphrates',en:'Tigris + Euphrates'},i:'wave',d:{zh:'Mesopotamia 一词来自希腊语，意为“两河之间的土地”。',en:'Mesopotamia comes from Greek, meaning “land between rivers.”'},f:{zh:'核心区域在今天伊拉克及周边地区。',en:'The core lies in today’s Iraq and nearby regions.'}},
+{n:{zh:'24 小时的远祖',en:'Ancestor of the 24-Hour Day'},l:{zh:'六十进制传统',en:'Base-60 tradition'},i:'star',d:{zh:'时间、角度和天文计算中的 60 进制，深深影响现代计时。',en:'Base-60 in time, angles and astronomy deeply shaped modern reckoning.'},f:{zh:'60 秒与 60 分钟仍保留着这条线索。',en:'Seconds and minutes still preserve this clue.'}},
+{n:{zh:'泥板比纸耐久',en:'Clay Outlasts Paper'},l:{zh:'档案悖论',en:'Archive paradox'},i:'tablet',d:{zh:'湿泥本来很普通，但晒干、火烧或遗址灾变会让泥板保存数千年。',en:'Wet clay was ordinary, but drying, firing or destruction can preserve tablets for millennia.'},f:{zh:'所以我们能读到很多很日常的文本。',en:'That is why so many ordinary texts survive.'}},
+{n:{zh:'不是单一民族',en:'Not One People'},l:{zh:'苏美尔、阿卡德、亚述、巴比伦',en:'Sumer, Akkad, Assyria, Babylon'},i:'crown',d:{zh:'“两河流域文明”是区域文明圈，不是一个连续不变的国家。',en:'“Mesopotamian civilisation” is a regional cultural world, not one unchanging state.'},f:{zh:'这点和“古埃及”很不一样。',en:'This differs sharply from the usual image of Egypt.'}}
+];
+var historyPages=[
+{c:'Archive Cover',t:{zh:'两河流域历史泥板',en:'Tablets of Mesopotamian History'},b:{zh:'这一组不是纸草卷，而是仿照两河流域泥板档案来阅读：城市、灌溉、神庙、王权、军队与书写在几千年里反复重组。可以逐页滑动，也可以直接跳到最后一页快速略过。',en:'This reader is styled as a clay-tablet archive rather than papyrus. Cities, irrigation, temples, kingship, armies and writing were recombined over millennia. Swipe page by page, or jump to the end if you want the short path.'},q:{zh:'两河流域的历史，首先是一部城市如何组织世界的历史。',en:'Mesopotamian history begins as the history of cities organising the world.'},m:[['形式','泥板档案'],['范围','苏美尔至波斯征服'],['读法','滑动 / 首末页']]},
+{c:'01 · Ubaid to Uruk',t:{zh:'从村落到城市革命',en:'From Villages to the Urban Revolution'},b:{zh:'约公元前 6500 年以后，南部美索不达米亚逐渐形成灌溉农业村落。到了乌鲁克时期，人口、工坊、神庙仓储、印章管理和远距离贸易被压缩进巨大的城市空间。早期文字不是突然为了文学而生，而是为了管理数量：谷物、羊群、啤酒、劳动者和祭品。',en:'After about 6500 BCE, southern Mesopotamia developed irrigated farming villages. By the Uruk period, population, workshops, temple storage, seal administration and long-distance exchange were compressed into large urban spaces. Early writing did not appear first for literature, but for quantities: grain, herds, beer, workers and offerings.'},q:{zh:'城市不是背景，而是新的生活机器。',en:'The city was not a backdrop, but a new machine for living.'},m:[['时间','c. 6500–3100 BC'],['地点','南部两河流域'],['关键词','灌溉、神庙、记账']]},
+{c:'02 · Early Dynastic',t:{zh:'城邦、神庙与水渠战争',en:'City-States, Temples and Canal Wars'},b:{zh:'早王朝时期的乌尔、乌鲁克、拉伽什、乌玛、尼普尔等城邦并不是孤立小国，它们共享神话、技术和书写传统，也会为了水渠、边界、耕地与贸易路线发生冲突。国王逐渐成为军政中心，但神庙仍掌握土地、劳力和仪式合法性。',en:'In the Early Dynastic age, Ur, Uruk, Lagash, Umma and Nippur were not isolated little states. They shared myth, technology and writing, yet fought over canals, boundaries, farmland and trade routes. Kings became military and political centres, while temples retained land, labour and ritual legitimacy.'},q:{zh:'灌溉带来丰收，也制造了边界。',en:'Irrigation created abundance, and boundaries.'},m:[['时间','c. 2900–2350 BC'],['政治','城邦竞争'],['核心','水与土地']]},
+{c:'03 · Akkad',t:{zh:'萨尔贡与“帝国”的发明',en:'Sargon and the Invention of Empire'},b:{zh:'阿卡德的萨尔贡在约公元前 24 世纪建立跨城邦统治，阿卡德语随行政和军队扩散。更重要的是，他制造了一种新的政治想象：国王不只是某城的守护者，也可以宣称统治“四方”。这种帝国语言后来被巴比伦和亚述不断继承。',en:'Sargon of Akkad forged rule across city-states around the 24th century BCE, and Akkadian spread through administration and the army. More importantly, he created a new political imagination: a king could claim not merely one city but the “four quarters.” Babylon and Assyria inherited that imperial language.'},q:{zh:'从城邦之王，到世界四方之王。',en:'From city king to king of the four quarters.'},m:[['时间','c. 2334–2154 BC'],['人物','萨尔贡、纳拉姆辛'],['遗产','帝国称号']]},
+{c:'04 · Ur III',t:{zh:'乌尔第三王朝的书记员国家',en:'The Scribal State of Ur III'},b:{zh:'阿卡德之后，乌尔第三王朝建立高度行政化的国家体系。大量泥板记录谷物、牲畜、工人配给、运输和神庙资产。这个时期让我们看见两河流域的“后台”：王权并不只靠军队，也靠书记员、度量衡、月份名、印章和仓库。',en:'After Akkad, the Third Dynasty of Ur built a highly administrative state. Huge numbers of tablets record grain, animals, rations, transport and temple property. This period reveals the backstage of Mesopotamia: kingship relied not only on armies, but on scribes, measures, month names, seals and storehouses.'},q:{zh:'泥板上的数字，是国家真正的骨架。',en:'The numbers on clay are the skeleton of the state.'},m:[['时间','c. 2112–2004 BC'],['中心','乌尔'],['关键词','行政、配给、档案']]},
+{c:'05 · Old Babylonian',t:{zh:'巴比伦与汉谟拉比法典',en:'Babylon and Hammurabi’s Code'},b:{zh:'公元前 18 世纪，汉谟拉比把巴比伦推向区域强权。他的法典石碑不只是“法律条文合集”，也是一件政治设计：国王站在太阳神沙玛什面前，显示法律来自神圣正义，执行者则是人间国王。条文涉及财产、债务、租佃、婚姻、伤害、奴隶和商业。',en:'In the 18th century BCE, Hammurabi made Babylon a regional power. His law stele is not merely a list of rules, but political design: the king stands before Shamash, showing law as divine justice administered by a human ruler. Its provisions touch property, debt, tenancy, marriage, injury, slavery and trade.'},q:{zh:'法律也是一种王权图像。',en:'Law is also an image of kingship.'},m:[['时间','c. 18th century BC'],['城市','巴比伦'],['文本','汉谟拉比法典']]},
+{c:'06 · Kassite and Middle Assyrian',t:{zh:'长时段的重组',en:'Long Recomposition'},b:{zh:'古巴比伦之后，区域进入复杂的王朝重组。喀西特人在巴比伦长期统治，亚述在北方逐渐强化，周边的赫梯、胡里特、埃兰和埃及也参与近东国际体系。两河流域不再只是内部城邦竞争，而是更大的青铜时代外交、婚姻、贡赋与战争网络的一部分。',en:'After Old Babylon, the region entered complex dynastic recomposition. Kassites ruled Babylon for a long span; Assyria strengthened in the north; Hittites, Hurrians, Elamites and Egypt all joined a wider Near Eastern system. Mesopotamia was now part of Bronze Age diplomacy, marriage, tribute and war.'},q:{zh:'两河流域从来不是孤岛。',en:'Mesopotamia was never an island.'},m:[['时间','c. 16th–11th c. BC'],['范围','近东国际体系'],['关键词','外交、王朝、边境']]},
+{c:'07 · Neo-Assyrian',t:{zh:'亚述军事帝国',en:'The Neo-Assyrian Military Empire'},b:{zh:'新亚述帝国以职业化军队、道路、行省、贡赋、迁徙政策和宫殿浮雕维系统治。尼姆鲁德、霍尔萨巴德与尼尼微的宫墙像连续叙事长卷：围城、狩猎、贡使、战车、河流渡运、被征服者。亚述把恐惧、秩序和视觉宣传组合成帝国技术。',en:'The Neo-Assyrian Empire ruled through professional armies, roads, provinces, tribute, deportations and palace reliefs. Nimrud, Khorsabad and Nineveh read like continuous narrative screens: sieges, hunts, tribute bearers, chariots, river crossings and conquered peoples. Assyria fused fear, order and visual propaganda into imperial technology.'},q:{zh:'亚述把恐惧也变成了治理技术。',en:'Assyria made fear a technology of rule.'},m:[['时间','c. 911–612 BC'],['中心','亚述、尼尼微'],['视觉','拉玛苏、宫殿浮雕']]},
+{c:'08 · Neo-Babylonian',t:{zh:'新巴比伦的蓝色记忆',en:'Neo-Babylonian Blue Memory'},b:{zh:'亚述崩溃后，新巴比伦短暂而耀眼。尼布甲尼撒二世时期，巴比伦以城墙、游行大道、伊什塔尔门、神庙与帝国仪式重塑自己。蓝色琉璃砖让泥砖城市拥有宝石般的表面，也让巴比伦成为后世关于奢华、骄傲和奇观的想象中心。',en:'After Assyria collapsed, Neo-Babylonian power burned briefly and brightly. Under Nebuchadnezzar II, Babylon reshaped itself with walls, the Processional Way, the Ishtar Gate, temples and imperial ritual. Blue glazed bricks gave a mudbrick city a jewel-like skin and made Babylon a later symbol of splendour, pride and wonder.'},q:{zh:'泥砖之城，也可以拥有宝石般的表面。',en:'A mudbrick city could wear a jewel-like skin.'},m:[['时间','626–539 BC'],['城市','巴比伦'],['符号','伊什塔尔门']]},
+{c:'09 · Achaemenid',t:{zh:'波斯征服之后',en:'After Persian Conquest'},b:{zh:'公元前 539 年，居鲁士进入巴比伦，两河流域被纳入阿契美尼德帝国。本地神庙、书记员和城市传统并未立刻消失，楔形文字仍继续使用；但政治中心转入更大的帝国网络。两河流域不再是唯一舞台，而成为横跨伊朗、安纳托利亚、埃及和中亚的大帝国的一部分。',en:'In 539 BCE Cyrus entered Babylon and Mesopotamia became part of the Achaemenid Empire. Local temples, scribes and urban traditions did not vanish at once; cuneiform continued. But the political centre moved into a larger imperial network stretching across Iran, Anatolia, Egypt and Central Asia.'},q:{zh:'终点不是消失，而是并入更大的世界。',en:'The endpoint was not disappearance, but absorption into a larger world.'},m:[['时间','539 BC onward'],['帝国','阿契美尼德波斯'],['变化','地方传统继续存在']]},
+{c:'End Tablet',t:{zh:'最后一块泥板',en:'The Last Tablet'},b:{zh:'如果只记住一件事：两河流域文明不是一个单线王朝故事，而是一套不断被不同城市和帝国重写的系统。它给后世留下城市行政、书写档案、法典想象、星象数学、洪水记忆和英雄史诗。它的伟大不只在“最早”，而在它把复杂社会第一次写得如此清楚。',en:'If you remember one thing: Mesopotamian civilisation is not a single dynastic line, but a system rewritten by many cities and empires. It left urban administration, written archives, legal imagination, astral mathematics, flood memory and heroic epic. Its greatness is not only being early, but writing complex society so clearly.'},q:{zh:'文明开始说话时，声音常常来自泥板。',en:'When civilisation began to speak, it often spoke from clay.'},m:[['总结','城市 + 文字 + 帝国'],['遗产','法律、数学、史诗'],['下一步','看地图与术语表']]}
+];
+var mythPages=[
+{c:'Archive Cover',t:{zh:'吉尔伽美什与创世泥板',en:'Gilgamesh and Creation Tablets'},b:{zh:'这一组把《吉尔伽美什史诗》和巴比伦创世史诗《埃努玛·埃利什》放在一起看。前者关心人的死亡、友谊和名声；后者关心神如何战胜混沌并安排世界。两者都像泥板上的低声提问：城市为什么存在，人为什么必须死亡，秩序从哪里来？',en:'This set reads the Epic of Gilgamesh alongside the Babylonian creation epic Enuma Elish. One asks about death, friendship and fame; the other about gods conquering chaos and arranging the world. Both ask from clay: why cities exist, why humans die, and where order comes from.'},q:{zh:'两河流域的神话很早就懂得：英雄不是因为不怕死才伟大。',en:'Mesopotamian myth understood early that heroes are not great because they do not fear death.'},m:[['形式','史诗泥板'],['文本','Gilgamesh / Enuma Elish'],['主题','死亡、秩序、城市']]},
+{c:'01 · Gilgamesh',t:{zh:'国王与野人',en:'The King and the Wild Man'},b:{zh:'吉尔伽美什是乌鲁克强大的国王，三分之二为神、三分之一为人，却因权力过度而让人民痛苦。众神造出野人恩奇都作为他的对手。恩奇都从草原进入城市，先与吉尔伽美什角力，随后成为朋友。故事一开始就很现代：文明需要英雄，但也需要约束英雄。',en:'Gilgamesh is the mighty king of Uruk, two-thirds divine and one-third human, yet his excess burdens the people. The gods create the wild man Enkidu as his counterpart. Enkidu comes from the steppe into the city, wrestles Gilgamesh, and becomes his friend. The story begins with a modern question: civilisation needs heroes, but must also restrain them.'},q:{zh:'真正改变英雄的，不是胜利，而是遇见另一个自己。',en:'What changes the hero is not victory, but meeting another self.'},m:[['地点','乌鲁克'],['人物','吉尔伽美什、恩奇都'],['主题','王权的边界']]},
+{c:'02 · Cedar Forest',t:{zh:'雪松林、胡姆巴巴与名声',en:'The Cedar Forest, Humbaba and Fame'},b:{zh:'吉尔伽美什和恩奇都前往遥远雪松林，挑战守护者胡姆巴巴。雪松代表珍贵木材，也代表城市欲望伸向边境资源。杀死守护者让英雄获得名声，却也冒犯神圣边界。史诗没有把功业讲得太轻松：每一次伟大行动，都可能留下道德债务。',en:'Gilgamesh and Enkidu travel to the distant Cedar Forest to challenge its guardian Humbaba. Cedar means precious timber, but also the city reaching toward frontier resources. Killing the guardian wins fame and violates a sacred boundary. The epic refuses easy triumph: every great deed can leave a moral debt.'},q:{zh:'史诗知道，名声从来不免费。',en:'The epic knows that fame is never free.'},m:[['地点','雪松林'],['对手','Humbaba'],['主题','资源与名声']]},
+{c:'03 · Ishtar',t:{zh:'拒绝女神与天牛',en:'Rejecting Ishtar and the Bull of Heaven'},b:{zh:'伊什塔尔向吉尔伽美什求爱，被他以她过去情人的悲惨结局为由拒绝。受辱的女神要求天牛降临乌鲁克。两位英雄杀死天牛，但胜利反而触怒众神，恩奇都被判死亡。这里的悲剧不只是神罚，而是人类荣耀与神圣尊严相撞。',en:'Ishtar proposes to Gilgamesh, who rejects her by listing the ruined fates of her former lovers. Insulted, she sends the Bull of Heaven against Uruk. The heroes kill it, but victory angers the gods, and Enkidu is condemned to die. The tragedy is not simply punishment; it is human glory colliding with divine dignity.'},q:{zh:'人的荣耀撞上神的尊严，悲剧就开始了。',en:'When human glory strikes divine dignity, tragedy begins.'},m:[['人物','伊什塔尔'],['怪物','天牛'],['后果','恩奇都之死']]},
+{c:'04 · Death',t:{zh:'死亡把国王变成人',en:'Death Makes the King Human'},b:{zh:'恩奇都病死后，吉尔伽美什第一次真正理解死亡。他为朋友哀悼，也为自己恐惧：如果这样强大的恩奇都会死，那么自己也会死。于是他脱下王者姿态，穿过荒野寻找永生。史诗最深的力量正在这里：它不是庆祝无敌，而是承认恐惧。',en:'When Enkidu dies, Gilgamesh truly understands death. He mourns his friend and fears for himself: if mighty Enkidu can die, so can he. He abandons royal posture and crosses the wilderness in search of immortality. The epic’s deepest force is here: not invincibility, but fear admitted.'},q:{zh:'他拥有城墙，却挡不住死亡。',en:'He owns the walls, but cannot wall out death.'},m:[['主题','死亡意识'],['旅程','寻找永生'],['转折','英雄变成人']]},
+{c:'05 · Flood',t:{zh:'洪水幸存者乌特纳庇什提姆',en:'Utnapishtim, Survivor of the Flood'},b:{zh:'吉尔伽美什找到乌特纳庇什提姆，听他讲述众神降下洪水毁灭人类，而他因神的提醒造船幸存。这个故事比许多后来的洪水传统更早，也很适合两河流域：河流让城市繁荣，失控的水也能吞没城市。洪水不是单纯灾难，而是文明对自然不稳定性的记忆。',en:'Gilgamesh finds Utnapishtim, who tells how the gods sent a flood to destroy humankind and how he survived by building a boat after divine warning. This flood story predates many later traditions and fits Mesopotamia perfectly: rivers make cities flourish, but uncontrolled water can swallow them. Flood is not just disaster, but civilisation remembering instability.'},q:{zh:'水既养活城市，也能吞没城市。',en:'Water feeds the city, and can swallow it.'},m:[['人物','Utnapishtim'],['母题','大洪水'],['含义','灾变记忆']]},
+{c:'06 · Return',t:{zh:'回到乌鲁克城墙',en:'Back to the Walls of Uruk'},b:{zh:'吉尔伽美什最终得到一株能返老还童的植物，却在洗浴时被蛇偷走。他不能带回永生，只能回到乌鲁克。史诗结尾让读者看城墙：人不能逃过死亡，但可以建造城市、保存名字、留下文字，让有限生命进入共同记忆。',en:'Gilgamesh finally obtains a plant of rejuvenation, but a snake steals it while he bathes. He cannot bring immortality home; he returns to Uruk. The epic ends by showing the city walls: humans cannot escape death, but they can build cities, preserve names and leave writing, letting finite lives enter shared memory.'},q:{zh:'史诗最后让我们看建筑，而不是神迹。',en:'The epic ends by showing us architecture, not miracle.'},m:[['结局','失去长生草'],['回归','乌鲁克'],['答案','城市与记忆']]},
+{c:'07 · Enuma Elish',t:{zh:'创世：马尔杜克击败提亚马特',en:'Creation: Marduk Defeats Tiamat'},b:{zh:'《埃努玛·埃利什》中，原初水体分为淡水阿普苏与咸水提亚马特。神明冲突升级后，巴比伦主神马尔杜克迎战提亚马特，以她的身体建立天地，并安排星辰、月份与神明职分。这不是纯粹自然神话，也是巴比伦把自己的主神抬升为宇宙中心的政治神学。',en:'In Enuma Elish, the primeval waters appear as freshwater Apsu and saltwater Tiamat. After divine conflict escalates, Babylon’s god Marduk defeats Tiamat, fashions heaven and earth from her body, and assigns stars, months and divine offices. This is not only nature myth; it is Babylonian political theology elevating its city god to cosmic centre.'},q:{zh:'创世故事，也可以是城市崛起的宣言。',en:'A creation story can also be a city’s manifesto.'},m:[['文本','Enuma Elish'],['对手','Tiamat'],['主题','混沌到秩序']]},
+{c:'End Tablet',t:{zh:'最后一块史诗泥板',en:'The Last Epic Tablet'},b:{zh:'两河流域神话真正迷人的地方，是它不把人类讲成全能。人需要神，却会冒犯神；人建造城市，却受制于河流；人追求永生，却只能得到名字、作品和记忆。正因为它很早就看见了人的边界，它的故事到今天仍然锋利。',en:'What makes Mesopotamian myth so compelling is that it never makes humans omnipotent. Humans need gods yet offend them; build cities yet depend on rivers; seek immortality yet receive only names, works and memory. Because it saw human limits so early, its stories remain sharp.'},q:{zh:'泥板碎了，问题还在。',en:'The tablet breaks; the question remains.'},m:[['总结','死亡、城市、秩序'],['遗产','洪水母题、英雄史诗'],['下一步','看神祇图鉴']]}
+];
+var terms=[
+['Sumer','苏美尔',{zh:'南部两河流域早期城市文明，语言与闪米特语族不同。',en:'Early urban civilisation in southern Mesopotamia; its language is not Semitic.'}],
+['Akkad','阿卡德',{zh:'阿卡德语与帝国传统的核心名称，也指萨尔贡建立的早期帝国。',en:'Name tied to the Akkadian language and Sargon’s early empire.'}],
+['Ziggurat','神庙塔',{zh:'阶梯状泥砖神庙高台，不是陵墓。',en:'A stepped mudbrick temple platform, not a tomb.'}],
+['Cuneiform','楔形文字',{zh:'芦苇笔压出的楔形书写系统，可书写多种语言。',en:'A wedge-shaped writing system made with a reed stylus, usable for many languages.'}],
+['Abzu / Apsu','阿布祖',{zh:'地下淡水深渊，与恩基/埃阿密切相关。',en:'The freshwater deep, closely associated with Enki/Ea.'}],
+['Lamassu','拉玛苏',{zh:'亚述宫门守护神兽，通常为人首、翼、牛身或狮身。',en:'Assyrian gate guardian, usually human-headed, winged, bull- or lion-bodied.'}],
+['Enuma Elish','埃努玛·埃利什',{zh:'巴比伦创世史诗，讲述马尔杜克击败提亚马特。',en:'Babylonian creation epic in which Marduk defeats Tiamat.'}],
+['Tablet of Destinies','命运牌',{zh:'象征宇宙秩序与统治权的神圣文书。',en:'A divine document symbolising cosmic order and rulership.'}]
+];
+var faqs=[
+{q:{zh:'两河流域就是今天的哪个国家？',en:'Which modern country is Mesopotamia?'},a:{zh:'核心在今天伊拉克，但历史上的两河流域也延伸到叙利亚东北、土耳其东南、伊朗西部和科威特附近。它是区域文明圈，不是现代国界内的单一国家。',en:'Its core is modern Iraq, but historical Mesopotamia extends into northeastern Syria, southeastern Turkey, western Iran and near Kuwait. It is a regional cultural world, not one modern country.'}},
+{q:{zh:'两河流域比古埃及更早吗？',en:'Is Mesopotamia older than Egypt?'},a:{zh:'两者都属于最早的文明中心。两河流域通常因最早城市化和楔形文字而被称为“文明摇篮”，但“谁最早”取决于你问的是农业、城市、文字、国家还是纪念建筑。',en:'Both are among the earliest civilisation centres. Mesopotamia is often called a cradle of civilisation for urbanism and writing, but “oldest” depends on whether you mean farming, cities, writing, states or monuments.'}},
+{q:{zh:'巴别塔等于真实的某一座神庙塔吗？',en:'Was the Tower of Babel a real ziggurat?'},a:{zh:'“巴别塔”传统很可能受到巴比伦大型神庙塔意象影响，尤其是 Etemenanki，但不能简单等同为一个可完全复原的历史事件。更稳妥的说法是：它保存了外部文化对巴比伦高塔、语言与帝国记忆的再解释。',en:'The Babel tradition was likely shaped by images of Babylonian ziggurats, especially Etemenanki, but should not be treated as a straightforward recoverable event. It is safer to see it as an external reinterpretation of Babylon, towers, language and empire.'}},
+{q:{zh:'空中花园真的存在吗？',en:'Did the Hanging Gardens exist?'},a:{zh:'它是古代七大奇迹之一，但考古与文本证据一直有争议。有学者认为它可能在巴比伦，也有人把线索转向尼尼微。网页里可以作为“传说与争议”处理，不建议当作完全确定的建筑复原。',en:'They are one of the Seven Wonders, but evidence is contested. Some place them in Babylon, others look toward Nineveh. Treat them as legend and debate, not a fully certain reconstruction.'}},
+{q:{zh:'楔形文字是字母吗？',en:'Is cuneiform an alphabet?'},a:{zh:'不是。楔形文字是一套书写系统，包含词符、音节符、限定符等，可以用来写不同语言。它更像一种“书写技术平台”。',en:'No. Cuneiform is a writing system with logograms, syllabic signs and determinatives, used for different languages. Think of it as a writing technology platform.'}},
+{q:{zh:'汉谟拉比法典是世界第一部法律吗？',en:'Was Hammurabi’s Code the first law code?'},a:{zh:'不是。更早的乌尔纳姆法典、利皮特-伊什塔尔法典等已经存在。汉谟拉比法典出名，是因为它保存完整、形象鲜明，而且把国王、太阳神沙玛什和“公正裁判”的政治形象放在同一座石碑上。',en:'No. Earlier traditions such as Ur-Nammu and Lipit-Ishtar existed. Hammurabi’s Code is famous because it is well preserved, visually iconic, and connects king, Shamash and justice on one monument.'}},
+{q:{zh:'“以眼还眼”是不是代表它很野蛮？',en:'Does “eye for eye” mean it was simply brutal?'},a:{zh:'不能只这样读。法典确实有严厉刑罚，也明显反映等级社会；但它还记录价格、租佃、雇佣、医学责任、建筑责任、继承和证据规则。它的价值在于让我们看到古巴比伦如何把日常纠纷写成公共秩序。',en:'That is too narrow. The code contains harsh punishments and reflects social hierarchy, but it also records prices, tenancy, wages, medicine, building responsibility, inheritance and evidence rules.'}},
+{q:{zh:'周杰伦《爱在西元前》和两河流域有什么关系？',en:'How does Jay Chou’s “Love Before BCE” connect to Mesopotamia?'},a:{zh:'这首歌把“汉谟拉比法典”“楔形文字”等意象带进流行文化，所以很多中文听众是先从歌曲记住这些名字，再回头认识巴比伦与两河文明。网页里把它当作入口，而不是当作历史资料本身。',en:'The song brought images such as Hammurabi’s Code and cuneiform into pop culture. Many Chinese-speaking listeners remember the names through music first, then discover Babylon and Mesopotamia afterward.'}},
+{q:{zh:'神庙塔是不是两河流域的金字塔？',en:'Are ziggurats Mesopotamian pyramids?'},a:{zh:'外形上都是阶梯状巨型建筑，但功能不同。埃及金字塔主要与王陵和来世观念有关；两河神庙塔更接近城市神庙平台，是神明、祭仪、城市身份和政治权威的高处。',en:'They may look similarly stepped, but the function differs. Egyptian pyramids relate mainly to royal tombs and afterlife; ziggurats are temple platforms tied to city gods, ritual, identity and authority.'}},
+{q:{zh:'吉尔伽美什是真实人物吗？',en:'Was Gilgamesh a real person?'},a:{zh:'苏美尔王表把吉尔伽美什列为乌鲁克早期国王，但史诗中的他已经高度文学化：三分之二为神、寻找永生、遇见洪水幸存者。更稳妥的说法是：可能有历史核心，但我们读到的是神话化的英雄。',en:'The Sumerian King List presents Gilgamesh as an early king of Uruk, but the epic figure is highly literary: partly divine, seeking immortality, meeting the flood survivor. It may have a historical core, but the surviving hero is mythic.'}},
+{q:{zh:'苏美尔、阿卡德、巴比伦、亚述是什么关系？',en:'How are Sumer, Akkad, Babylon and Assyria related?'},a:{zh:'它们不是一条单纯的“朝代接龙”。苏美尔偏早期南部城市传统；阿卡德代表闪米特语国家和帝国想象；巴比伦在南部继承并重写许多传统；亚述在北部形成强大的军事帝国。它们共享文字、神话和制度，又不断竞争。',en:'They are not a simple dynastic sequence. Sumer is an early southern urban tradition; Akkad marks Semitic language and imperial imagination; Babylon reworked southern traditions; Assyria became a northern military empire. They shared writing, myth and institutions while competing.'}},
+{q:{zh:'为什么泥板能保存这么久？',en:'Why did clay tablets survive so long?'},a:{zh:'泥板可以晒干，也可以被火烧硬。很多城市毁灭时的大火反而把泥板“烧成陶”，让账本、书信、法典、数学题和史诗碎片保存下来。这也是两河流域史料特别丰富的原因之一。',en:'Tablets could be dried or fired. Fires that destroyed cities sometimes baked clay into ceramic, preserving accounts, letters, law, mathematics and epic fragments. That is one reason Mesopotamian evidence is so rich.'}}
+];
+function localize(){
+  document.documentElement.lang=Lang==='zh'?'zh-CN':'en';
+  document.querySelectorAll('[data-i18n]').forEach(function(el){var k=el.getAttribute('data-i18n');if(I18N[Lang][k])el.innerHTML=I18N[Lang][k]});
+  document.getElementById('langBtn').textContent=Lang==='zh'?'EN':'中';
+  document.getElementById('godSearch').placeholder=Lang==='zh'?'搜索神名、领域或城市…':'Search name, domain or city...';
+  updateSoundButton();
+}
+function renderHero(){
+  document.getElementById('heroStats').innerHTML=heroStats.map(function(s){return '<div class="stat"><b>'+s.v+'</b><span>'+T(s.k)+'</span></div>'}).join('');
+  document.getElementById('heroIndex').innerHTML=indexItems.map(function(x){return '<a href="'+x[0]+'">'+ICON[x[3]]+'<span>'+(Lang==='zh'?x[1]:x[2])+'</span></a>'}).join('');
+  document.getElementById('quickGrid').innerHTML=quick.map(function(q){return '<a class="quick" href="'+q.href+'"><span class="num">'+q.n+'</span><h3>'+T(q.t)+'</h3><p>'+T(q.d)+'</p></a>'}).join('');
+}
+var godCat='all',godQuery='';
+var godImages={
+  'Anu':'assets/gods/anu.jpg',
+  'Enlil':'assets/gods/enlil.jpg',
+  'Enki / Ea':'assets/gods/enki.jpg',
+  'Inanna / Ishtar':'assets/gods/inanna.jpg',
+  'Marduk':'assets/gods/marduk.jpg',
+  'Ashur':'assets/gods/ashur.jpg',
+  'Utu / Shamash':'assets/gods/utu.jpg',
+  'Nanna / Sin':'assets/gods/nanna.jpg',
+  'Ereshkigal':'assets/gods/ereshkigal.jpg',
+  'Nergal':'assets/gods/nergal.jpg',
+  'Tiamat':'assets/gods/tiamat.jpg',
+  'Pazuzu':'assets/gods/pazuzu.jpg'
+};
+function renderGodFilters(){
+  document.getElementById('godFilters').innerHTML=Object.keys(cats).map(function(c){return '<button class="chip '+(godCat===c?'active':'')+'" data-cat="'+c+'">'+T(cats[c])+'</button>'}).join('');
+  document.querySelectorAll('#godFilters .chip').forEach(function(b){b.onclick=function(){godCat=b.getAttribute('data-cat');tapSound('tap');renderGods()}});
+}
+function godCard(g){
+  var img=godImages[g.l]||'assets/mesopotamia-hero.png';
+  return '<article class="flip reveal" tabindex="0" role="button" aria-expanded="false"><div class="flip-inner"><div class="face front"><img class="god-art" src="'+img+'" alt="'+esc(T(g.n))+'" loading="lazy">'+aiLabel()+'<div class="god-front-copy"><div class="sigil">'+ICON[g.s]+'</div><h3>'+T(g.n)+'</h3><div class="latin">'+g.l+'</div><span class="badge">'+T(g.role)+'</span><p class="mini">'+g.city+'</p></div></div><div class="face back"><h3>'+T(g.n)+'</h3><div class="latin">'+g.l+'</div><p>'+T(g.d)+'</p><div class="attrs">'+g.a.map(function(a){return '<div><b>'+esc(labelText(a[0]))+'</b>'+esc(metaValue(a[1]))+'</div>'}).join('')+'</div></div></div></article>';
+}
+function renderGods(){
+  renderGodFilters();
+  var q=godQuery.toLowerCase();
+  var items=gods.filter(function(g){
+    var hay=[T(g.n),g.l,T(g.role),g.city,T(g.d)].join(' ').toLowerCase();
+    return (godCat==='all'||g.cat===godCat)&&(!q||hay.indexOf(q)>-1);
+  });
+  document.getElementById('godCards').innerHTML=items.map(godCard).join('');
+  observeReveals();
+}
+function infoCard(o){
+  return '<article class="info reveal"><div class="icon">'+ICON[o.i]+'</div><h3>'+T(o.n)+'</h3><div class="latin">'+T(o.l)+'</div><p>'+T(o.d)+'</p><div class="fact">'+T(o.f)+'</div></article>';
+}
+var cityImages=[
+  'assets/cities-monuments-artifacts/cities-rivers/uruk-city.jpg',
+  'assets/cities-monuments-artifacts/cities-rivers/river-trade.jpg',
+  'assets/cities-monuments-artifacts/monuments-architecture/ziggurat.jpg',
+  'assets/cities-monuments-artifacts/monuments-architecture/ishtar-gate.jpg',
+  'assets/cities-monuments-artifacts/monuments-architecture/assyrian-relief.jpg',
+  'assets/cities-monuments-artifacts/monuments-architecture/royal-tombs-ur.jpg',
+  'assets/cities-monuments-artifacts/writing-artifacts/cuneiform-tablets.jpg',
+  'assets/cities-monuments-artifacts/writing-artifacts/cylinder-seal.jpg'
+];
+function cityCard(o,i){
+  return '<article class="info museum-card reveal"><img class="artifact-image" src="'+cityImages[i]+'" alt="'+esc(T(o.n))+'" loading="lazy">'+aiLabel()+'<div class="artifact-copy"><div class="latin">'+T(o.l)+'</div><h3>'+T(o.n)+'</h3><p>'+T(o.d)+'</p><div class="fact">'+T(o.f)+'</div></div></article>';
+}
+function renderInfo(){
+  document.getElementById('cityGrid').innerHTML=cities.map(cityCard).join('');
+  document.getElementById('writingGrid').innerHTML=writingItems.map(infoCard).join('');
+  document.getElementById('scienceGrid').innerHTML=scienceItems.map(infoCard).join('');
+  document.getElementById('societyGrid').innerHTML=societyItems.map(infoCard).join('');
+  document.getElementById('numberGrid').innerHTML=numbers.map(infoCard).join('');
+  document.getElementById('lawTable').innerHTML='<thead><tr><th>'+(Lang==='zh'?'法典':'Code')+'</th><th>'+(Lang==='zh'?'重点':'Focus')+'</th><th>'+(Lang==='zh'?'时期':'Period')+'</th></tr></thead><tbody>'+lawRows.map(function(r){return '<tr><td>'+T(r[0])+'</td><td>'+T(r[1])+'</td><td>'+T(r[2])+'</td></tr>'}).join('')+'</tbody>';
+  document.getElementById('numeralDemo').innerHTML=numeralGlyphs.map(function(n){return '<div class="ncell"><div class="nglyph">'+n.g+'</div><span class="nval">= '+n.v+'</span><span class="nlabel">'+T(n.l)+'</span></div>'}).join('');
+}
+function renderTimeline(){
+  var el=document.getElementById('timeline');if(!el)return;
+  var items=historyPages.filter(function(p){return p.c!=='Archive Cover'&&p.c!=='End Tablet'});
+  el.innerHTML=items.map(function(p,i){var date=p.m&&p.m[0]?metaValue(p.m[0][1]):'';return '<button class="tl-item" data-i="'+(i+1)+'"><span class="tl-dot"></span><b>'+T(p.t)+'</b><span>'+esc(date)+'</span></button>'}).join('');
+  el.querySelectorAll('.tl-item').forEach(function(btn){btn.onclick=function(){tapSound('tap');jumpBook('historyBook',+btn.getAttribute('data-i'));document.getElementById('history').scrollIntoView({behavior:'smooth',block:'start'})}});
+}
+function renderMap(){
+  var tigris=Lang==='zh'?'底格里斯河':'Tigris', euphrates=Lang==='zh'?'幼发拉底河':'Euphrates';
+  var svg='<svg viewBox="0 0 520 620" role="img" aria-label="'+(Lang==='zh'?'两河流域地图':'Mesopotamia map')+'"><defs><linearGradient id="river" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#0d789d"/><stop offset="1" stop-color="#195170"/></linearGradient></defs><rect width="520" height="620" rx="6" fill="#d9bd82"/><path d="M78 570C155 510 145 448 184 392c48-69 38-131 90-189 36-40 72-75 83-150" fill="none" stroke="url(#river)" stroke-width="17" stroke-linecap="round" opacity=".92"/><path d="M216 574c48-58 57-126 78-182 24-64 74-101 96-168 20-60 20-105 48-170" fill="none" stroke="url(#river)" stroke-width="13" stroke-linecap="round" opacity=".82"/><path d="M36 548c90-8 148 18 238 2 80-14 135-40 208-26" fill="none" stroke="#7f986d" stroke-width="26" opacity=".17"/><path d="M46 84c80 14 126 12 202-10M34 138c78 16 142 4 212 18M292 80c56 21 111 25 170 13M326 134c58 12 102 19 152 9" fill="none" stroke="#714b24" stroke-width="1.2" opacity=".32"/><text x="58" y="52" fill="#5b371b" font-family="Georgia" font-size="19">'+tigris+'</text><text x="328" y="52" fill="#5b371b" font-family="Georgia" font-size="19">'+euphrates+'</text>';
+  svg+=mapSites.map(function(s){return '<g class="site" data-id="'+s.id+'" tabindex="0"><circle cx="'+s.x+'" cy="'+s.y+'" r="8"/><text x="'+(s.x+12)+'" y="'+(s.y+4)+'">'+T(s.n)+'</text></g>'}).join('');
+  svg+='</svg>';
+  document.getElementById('mapPanel').innerHTML=svg;
+  document.querySelectorAll('.site').forEach(function(el){el.onclick=function(){tapSound('tap');setMap(el.getAttribute('data-id'))};el.onkeydown=function(e){if(e.key==='Enter'){tapSound('tap');setMap(el.getAttribute('data-id'))}}});
+  setMap('babylon');
+}
+function setMap(id){
+  var s=mapSites.find(function(x){return x.id===id})||mapSites[0];
+  document.querySelectorAll('.site').forEach(function(el){el.classList.toggle('active',el.getAttribute('data-id')===id)});
+  document.getElementById('mapInfo').innerHTML='<div class="type">'+(Lang==='zh'?'地点':'Site')+'</div><h3>'+T(s.n)+'</h3><div class="latin">'+T(s.t)+'</div><p>'+T(s.d)+'</p>';
+}
+var audioCtx=null,audioNodes=[],audioTimers=[],audioMaster=null,soundOn=false;
+function updateSoundButton(){
+  var btn=document.getElementById('soundBtn'); if(!btn)return;
+  btn.classList.toggle('on',soundOn);
+  btn.setAttribute('aria-label',soundOn?(Lang==='zh'?'关闭声音':'Mute sound'):(Lang==='zh'?'打开声音':'Turn on sound'));
+  document.getElementById('soundIcon').innerHTML=soundOn?'<path d="M4 14V10h4l5-4v12l-5-4H4Z"/><path d="M17 9.5a4 4 0 0 1 0 5" opacity=".6"/><path d="M19.5 7a7.5 7.5 0 0 1 0 10" opacity=".35"/>':'<path d="M4 14V10h4l5-4v12l-5-4H4Z"/><path d="M18 9l3 3-3 3M21 9l-3 3 3 3"/>';
+}
+function makeNoiseBuffer(ctx){
+  var len=ctx.sampleRate*2,buf=ctx.createBuffer(1,len,ctx.sampleRate),data=buf.getChannelData(0);
+  for(var i=0;i<len;i++)data[i]=(Math.random()*2-1)*0.55;
+  return buf;
+}
+function makeRiverBuffer(ctx){
+  var len=ctx.sampleRate*4,buf=ctx.createBuffer(1,len,ctx.sampleRate),data=buf.getChannelData(0),last=0;
+  for(var i=0;i<len;i++){last=last*.985+(Math.random()*2-1)*.015;data[i]=last*3.6}
+  return buf;
+}
+function startSound(){
+  if(soundOn)return;
+  var C=window.AudioContext||window.webkitAudioContext;if(!C)return;
+  audioCtx=audioCtx||new C();
+  if(audioCtx.state==='suspended')audioCtx.resume();
+  var master=audioCtx.createGain();master.gain.value=0;master.gain.linearRampToValueAtTime(.22,audioCtx.currentTime+1.6);
+  var comp=audioCtx.createDynamicsCompressor();comp.threshold.value=-20;comp.knee.value=18;comp.ratio.value=4;comp.attack.value=.01;comp.release.value=.24;
+  master.connect(comp);comp.connect(audioCtx.destination);audioMaster=master;
+  var river=audioCtx.createBufferSource();river.buffer=makeRiverBuffer(audioCtx);river.loop=true;
+  var riverFilter=audioCtx.createBiquadFilter();riverFilter.type='lowpass';riverFilter.frequency.value=720;riverFilter.Q.value=.65;
+  var riverGain=audioCtx.createGain();riverGain.gain.value=.26;
+  var riverLfo=audioCtx.createOscillator(),riverLfoGain=audioCtx.createGain();riverLfo.type='sine';riverLfo.frequency.value=.11;riverLfoGain.gain.value=.08;
+  riverLfo.connect(riverLfoGain);riverLfoGain.connect(riverGain.gain);
+  river.connect(riverFilter);riverFilter.connect(riverGain);riverGain.connect(master);river.start();riverLfo.start();
+  var ripple=audioCtx.createBufferSource();ripple.buffer=makeNoiseBuffer(audioCtx);ripple.loop=true;
+  var rippleFilter=audioCtx.createBiquadFilter();rippleFilter.type='bandpass';rippleFilter.frequency.value=1350;rippleFilter.Q.value=1.15;
+  var rippleGain=audioCtx.createGain();rippleGain.gain.value=.105;
+  ripple.connect(rippleFilter);rippleFilter.connect(rippleGain);rippleGain.connect(master);ripple.start();
+  var drone=audioCtx.createOscillator();drone.type='sawtooth';drone.frequency.value=73.42;
+  var drone2=audioCtx.createOscillator();drone2.type='sine';drone2.frequency.value=110;
+  var droneFilter=audioCtx.createBiquadFilter();droneFilter.type='lowpass';droneFilter.frequency.value=260;
+  var droneGain=audioCtx.createGain();droneGain.gain.value=.13;
+  drone.connect(droneFilter);drone2.connect(droneFilter);droneFilter.connect(droneGain);droneGain.connect(master);drone.start();drone2.start();
+  var lyreBus=audioCtx.createGain();lyreBus.gain.value=.44;lyreBus.connect(master);
+  var delay=audioCtx.createDelay(1.2);delay.delayTime.value=.34;
+  var feedback=audioCtx.createGain();feedback.gain.value=.22;
+  var wet=audioCtx.createGain();wet.gain.value=.2;
+  lyreBus.connect(delay);delay.connect(feedback);feedback.connect(delay);delay.connect(wet);wet.connect(master);
+  var scale=[146.83,164.81,174.61,220,246.94,293.66,329.63,440,196.00,261.63,349.23,392.00];
+  var pattern=[0,2,4,3,5,4,2,1,0,3,5,6,4,2,3,1],step=0,drumStep=0;
+  function pluck(freq,when,amp){
+    var osc=audioCtx.createOscillator(),osc2=audioCtx.createOscillator(),gain=audioCtx.createGain(),filter=audioCtx.createBiquadFilter();
+    osc.type='triangle';osc2.type='sine';osc.frequency.setValueAtTime(freq,when);osc2.frequency.setValueAtTime(freq*2.01,when);
+    filter.type='bandpass';filter.frequency.setValueAtTime(980+Math.random()*520,when);filter.Q.value=8;
+    gain.gain.setValueAtTime(.0001,when);gain.gain.linearRampToValueAtTime(amp,when+.014);gain.gain.exponentialRampToValueAtTime(.0001,when+1.15);
+    osc.connect(filter);osc2.connect(filter);filter.connect(gain);gain.connect(lyreBus);
+    osc.start(when);osc2.start(when);osc.stop(when+1.18);osc2.stop(when+1.18);
+  }
+  function drum(when,strong){
+    var osc=audioCtx.createOscillator(),gain=audioCtx.createGain(),filter=audioCtx.createBiquadFilter();
+    osc.type='sine';osc.frequency.setValueAtTime(strong?92:72,when);osc.frequency.exponentialRampToValueAtTime(strong?42:48,when+.22);
+    filter.type='lowpass';filter.frequency.value=180;
+    gain.gain.setValueAtTime(.0001,when);gain.gain.linearRampToValueAtTime(strong ? .42 : .22,when+.012);gain.gain.exponentialRampToValueAtTime(.0001,when+.42);
+    osc.connect(filter);filter.connect(gain);gain.connect(master);osc.start(when);osc.stop(when+.45);
+  }
+  function rattle(when){
+    var src=audioCtx.createBufferSource(),gain=audioCtx.createGain(),filter=audioCtx.createBiquadFilter();
+    src.buffer=makeNoiseBuffer(audioCtx);filter.type='highpass';filter.frequency.value=2600;
+    gain.gain.setValueAtTime(.0001,when);gain.gain.linearRampToValueAtTime(.055,when+.01);gain.gain.exponentialRampToValueAtTime(.0001,when+.09);
+    src.connect(filter);filter.connect(gain);gain.connect(master);src.start(when);src.stop(when+.1);
+  }
+  function reed(freq,when,hold){
+    var osc=audioCtx.createOscillator(),gain=audioCtx.createGain(),filter=audioCtx.createBiquadFilter(),vib=audioCtx.createOscillator(),vibGain=audioCtx.createGain();
+    osc.type='square';osc.frequency.setValueAtTime(freq,when);
+    vib.type='sine';vib.frequency.value=5.5;vibGain.gain.value=2.6;vib.connect(vibGain);vibGain.connect(osc.frequency);
+    filter.type='bandpass';filter.frequency.value=1250;filter.Q.value=1.4;
+    gain.gain.setValueAtTime(.0001,when);gain.gain.linearRampToValueAtTime(.055,when+.06);gain.gain.setValueAtTime(.05,when+hold*.65);gain.gain.exponentialRampToValueAtTime(.0001,when+hold);
+    osc.connect(filter);filter.connect(gain);gain.connect(master);vib.start(when);osc.start(when);osc.stop(when+hold+.05);vib.stop(when+hold+.05);
+  }
+  function harp(freq,when){
+    var o1=audioCtx.createOscillator(),o2=audioCtx.createOscillator(),g=audioCtx.createGain(),f=audioCtx.createBiquadFilter();
+    o1.type='sawtooth';o2.type='sawtooth';o1.frequency.setValueAtTime(freq,when);o2.frequency.setValueAtTime(freq*1.004,when);
+    f.type='lowpass';f.frequency.setValueAtTime(2600,when);f.frequency.exponentialRampToValueAtTime(680,when+.9);f.Q.value=.4;
+    g.gain.setValueAtTime(.0001,when);g.gain.linearRampToValueAtTime(.085,when+.009);g.gain.exponentialRampToValueAtTime(.0001,when+.95);
+    o1.connect(f);o2.connect(f);f.connect(g);g.connect(lyreBus);
+    o1.start(when);o2.start(when);o1.stop(when+1);o2.stop(when+1);
+  }
+  function bell(freq,when){
+    var out=audioCtx.createGain();out.gain.setValueAtTime(.0001,when);out.gain.linearRampToValueAtTime(.08,when+.015);out.gain.exponentialRampToValueAtTime(.0001,when+1.8);out.connect(master);
+    [1,2.41,3.12].forEach(function(mult,i){
+      var osc=audioCtx.createOscillator(),gain=audioCtx.createGain();
+      osc.type='sine';osc.frequency.setValueAtTime(freq*mult,when);gain.gain.value=i===0 ? .9 : .34;
+      osc.connect(gain);gain.connect(out);osc.start(when);osc.stop(when+1.85);
+    });
+  }
+  function frameDrum(when){
+    var src=audioCtx.createBufferSource(),gain=audioCtx.createGain(),filter=audioCtx.createBiquadFilter();
+    src.buffer=makeNoiseBuffer(audioCtx);filter.type='bandpass';filter.frequency.value=820;filter.Q.value=.8;
+    gain.gain.setValueAtTime(.0001,when);gain.gain.linearRampToValueAtTime(.14,when+.008);gain.gain.exponentialRampToValueAtTime(.0001,when+.18);
+    src.connect(filter);filter.connect(gain);gain.connect(master);src.start(when);src.stop(when+.2);
+  }
+  function phrase(){
+    if(!soundOn||!audioCtx)return;
+    var now=audioCtx.currentTime+.04;
+    for(var i=0;i<8;i++){
+      var idx=pattern[(step+i)%pattern.length],oct=i%4===3 ? .5 : 1;
+      pluck(scale[idx]*oct,now+i*.43,i%3===0 ? .23 : .16);
+      if(i===1||i===5)reed(scale[(idx+2)%scale.length]*2,now+i*.43+.06,.58);
+      if(i===0||i===4)drum(now+i*.43,i===0);
+      if(i===2||i===6)rattle(now+i*.43+.08);
+      if(i===3)bell(scale[idx]*3,now+i*.43+.02);
+      if(i===6)harp(scale[(idx+7)%scale.length]*2,now+i*.43+.03);
+    }
+    step=(step+8)%pattern.length;
+  }
+  function heartbeat(){
+    if(!soundOn||!audioCtx)return;
+    var now=audioCtx.currentTime+.03;drum(now,drumStep%4===0);if(drumStep%2===1)rattle(now+.18);if(drumStep%3===2)frameDrum(now+.31);drumStep++;
+  }
+  var hurrianSeq=[7,6,4,7,9,7,6,4,2,4,6,7,9,10,9,7];
+  function hurrianPhrase(){
+    if(!soundOn||!audioCtx)return;
+    var now=audioCtx.currentTime+.06;
+    hurrianSeq.forEach(function(idx,i){
+      reed(scale[idx%scale.length],now+i*.6,1.05);
+      if(i%3===0)harp(scale[idx%scale.length]*2,now+i*.6+.12);
+    });
+  }
+  phrase();
+  setTimeout(hurrianPhrase,4200);
+  audioTimers=[setInterval(phrase,3440),setInterval(heartbeat,1720),setInterval(hurrianPhrase,10320)];
+  audioNodes=[river,ripple,riverLfo,drone,drone2,master,comp,riverFilter,riverGain,riverLfoGain,rippleFilter,rippleGain,droneFilter,droneGain,lyreBus,delay,feedback,wet];soundOn=true;updateSoundButton();
+}
+function stopSound(){
+  audioTimers.forEach(function(t){clearInterval(t)});audioTimers=[];
+  audioNodes.forEach(function(n){try{n.stop&&n.stop()}catch(e){}try{n.disconnect&&n.disconnect()}catch(e){}});
+  audioNodes=[];audioMaster=null;soundOn=false;updateSoundButton();
+}
+function toggleSound(){soundOn?stopSound():startSound()}
+function tapSound(kind){
+  if(!soundOn||!audioCtx)return;
+  var osc=audioCtx.createOscillator(),gain=audioCtx.createGain();
+  osc.type=kind==='page'?'triangle':'sine';
+  osc.frequency.value=kind==='page'?196:587.33;
+  gain.gain.setValueAtTime(kind==='page' ? .11 : .06,audioCtx.currentTime);
+  gain.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+(kind==='page' ? .22 : .08));
+  osc.connect(gain);gain.connect(audioMaster||audioCtx.destination);osc.start();osc.stop(audioCtx.currentTime+(kind==='page' ? .24 : .1));
+}
+var books={};
+function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+var labelMap={
+  '形式':'Form','范围':'Scope','读法':'How to read','时间':'Date','地点':'Place','关键词':'Keywords','政治':'Politics','核心':'Core issue','人物':'Figures','遗产':'Legacy','中心':'Centre','城市':'City','文本':'Text','视觉':'Visual language','帝国':'Empire','变化':'Change','总结':'Summary','下一步':'Next','对手':'Opponent','怪物':'Creature','后果':'Consequence','主题':'Theme','旅程':'Journey','转折':'Turn','母题':'Motif','含义':'Meaning','结局':'Ending','回归':'Return','答案':'Answer','领域':'Domain','符号':'Symbol','关联城市':'City','圣所':'Sanctuary','气质':'Character','圣物':'Emblem','类型':'Type','神话':'Myth'
+};
+var valueMap={
+  '泥板档案':'Clay tablet archive','苏美尔至波斯征服':'Sumer to Persian conquest','滑动 / 首末页':'Swipe / first and last','南部两河流域':'Southern Mesopotamia','灌溉、神庙、记账':'Irrigation, temples, accounting','城邦竞争':'City-state rivalry','水与土地':'Water and land','萨尔贡、纳拉姆辛':'Sargon, Naram-Sin','帝国称号':'Imperial titles','乌尔':'Ur','行政、配给、档案':'Administration, rations, archives','巴比伦':'Babylon','汉谟拉比法典':'Code of Hammurabi','近东国际体系':'Near Eastern system','外交、王朝、边境':'Diplomacy, dynasties, frontiers','亚述、尼尼微':'Assur, Nineveh','拉玛苏、宫殿浮雕':'Lamassu, palace reliefs','伊什塔尔门':'Ishtar Gate','阿契美尼德波斯':'Achaemenid Persia','地方传统继续存在':'Local traditions continued','城市 + 文字 + 帝国':'Cities + writing + empire','法律、数学、史诗':'Law, mathematics, epic','看地图与术语表':'Map and glossary','史诗泥板':'Epic tablets','死亡、秩序、城市':'Death, order, cities','死亡、城市、秩序':'Death, cities, order','吉尔伽美什、恩奇都':'Gilgamesh, Enkidu','王权的边界':'Limits of kingship','雪松林':'Cedar Forest','资源与名声':'Resources and fame','伊什塔尔':'Ishtar','天牛':'Bull of Heaven','恩奇都之死':'Death of Enkidu','死亡意识':'Awareness of death','寻找永生':'Search for immortality','英雄变成人':'Hero becomes human','大洪水':'Great Flood','灾变记忆':'Disaster memory','失去长生草':'Loss of the plant of life','城市与记忆':'City and memory','混沌到秩序':'Chaos to order','洪水母题、英雄史诗':'Flood motif, heroic epic','看神祇图鉴':'Pantheon','天空、王权授权':'Sky, royal authority','角冠、星天':'Horned crown, starry sky','乌鲁克':'Uruk','风、命令、命运':'Wind, command, destiny','尼普尔 Ekur':'Ekur at Nippur','严厉的秩序':'Severe order','水、智慧、工艺':'Water, wisdom, craft','埃利都':'Eridu','流水、鱼、山羊鱼':'Flowing water, fish, goat-fish','爱、战争、金星':'Love, war, Venus','八角星、狮子':'Eight-pointed star, lion','王权、秩序、魔法':'Kingship, order, magic','锄、蛇龙':'Spade, serpent-dragon','帝国、战争、王权':'Empire, war, kingship','翼日轮':'Winged sun disk','亚述城':'Assur','太阳、法律、真相':'Sun, law, truth','太阳盘、锯齿光芒':'Sun disk, saw-toothed rays','西帕尔、拉尔萨':'Sippar, Larsa','月亮、历法':'Moon, calendar','新月':'Crescent moon','乌尔、哈兰':'Ur, Harran','冥界、死亡秩序':'Underworld, order of death','伊南娜下降冥界':'Descent of Inanna','冷峻、不可谈判':'Cold, non-negotiable','瘟疫、战争、冥界':'Plague, war, underworld','库塔':'Kutha','狮性、火热':'Lion-like heat','原初海洋、混沌':'Primordial sea, chaos','埃努玛·埃利什':'Enuma Elish','马尔杜克':'Marduk','恶风、驱邪':'Evil wind, apotropaic power','护符性神魔':'Protective demon','翼、爪、猛兽面':'Wings, claws, beast face'
+};
+function labelText(s){return Lang==='en'?(labelMap[s]||s):s}
+function metaValue(s){return Lang==='en'?(valueMap[s]||s):s}
+function chapText(c){
+  if(typeof c==='object')return T(c);
+  if(Lang==='zh'){
+    var zhChaps={
+      'Archive Cover':'档案封面','End Tablet':'末页泥板','01 · Uruk':'01 · 乌鲁克','02 · Early Dynastic':'02 · 早王朝时期','03 · Akkad':'03 · 阿卡德帝国','04 · Ur III':'04 · 乌尔第三王朝','05 · Old Babylonian':'05 · 古巴比伦时期','06 · Kassite and Middle Assyrian':'06 · 喀西特与中古亚述','07 · Neo-Assyrian':'07 · 新亚述帝国','08 · Neo-Babylonian':'08 · 新巴比伦时期','09 · Achaemenid':'09 · 阿契美尼德波斯','01 · Gilgamesh':'01 · 吉尔伽美什','02 · Cedar Forest':'02 · 雪松林','03 · Ishtar':'03 · 伊什塔尔与天牛','04 · Death':'04 · 死亡意识','05 · Flood':'05 · 大洪水','06 · Return':'06 · 返回乌鲁克','07 · Enuma Elish':'07 · 埃努玛·埃利什'
+    };
+    return zhChaps[c]||c;
+  }
+  return c;
+}
+function metaHtml(p){
+  if(!p.m)return '';
+  return '<div class="tablet-meta">'+p.m.map(function(x){return '<div><b>'+esc(labelText(x[0]))+'</b>'+esc(metaValue(x[1]))+'</div>'}).join('')+'</div>';
+}
+function pageHtml(p){
+  var glyphs=['𒀭 𒈗 𒆠 𒊩 𒌓 𒀀 𒂍','𒋛 𒆳 𒉌 𒅗 𒊒 𒁀','𒄑 𒈨 𒌋 𒁹 𒉺 𒅆','𒀝 𒊬 𒌦 𒇻 𒂊 𒀜','𒁉 𒅎 𒋫 𒄿 𒉡 𒊕','𒆜 𒈠 𒁺 𒊑 𒄀 𒌍'];
+  var rows=glyphs.map(function(g){return '<div class="cunei-row">'+g+'</div>'}).join('');
+  return '<section class="tablet-page"><div class="tablet-face"><div class="tablet-inscription"><div class="seal-mark">𒀭</div>'+rows+'</div><div class="tablet-translation"><div class="chap">'+esc(chapText(p.c))+'</div><h3>'+T(p.t)+'</h3><p>'+T(p.b)+'</p><div class="book-quote">'+T(p.q)+'</div>'+metaHtml(p)+'</div></div></section>';
+}
+function makeBook(id,pages,countId,prevId,nextId,firstId,lastId,dotsId){
+  books[id]={pages:pages,i:0,countId:countId,prevId:prevId,nextId:nextId,firstId:firstId,lastId:lastId,dotsId:dotsId,dragX:0,startX:0,scrollTimer:null,dragging:false,scrolling:false};
+  document.getElementById(id).innerHTML='<div class="book-track">'+pages.map(pageHtml).join('')+'</div>';
+  document.getElementById(prevId).onclick=function(){turnBook(id,-1)};
+  document.getElementById(nextId).onclick=function(){turnBook(id,1)};
+  document.getElementById(firstId).onclick=function(){jumpBook(id,0)};
+  document.getElementById(lastId).onclick=function(){jumpBook(id,pages.length-1)};
+  attachSwipe(id);drawBook(id);
+}
+function attachSwipe(id){
+  var el=document.getElementById(id),b=books[id];
+  el.addEventListener('scroll',function(){
+    if(b.scrolling)return;
+    clearTimeout(b.scrollTimer);
+    b.scrollTimer=setTimeout(function(){
+      var next=Math.round(el.scrollLeft/el.clientWidth);
+      next=Math.max(0,Math.min(b.pages.length-1,next));
+      if(next!==b.i){b.i=next;tapSound('page');drawBook(id,true)}
+    },90);
+  });
+  el.onpointerdown=function(e){
+    if(e.pointerType==='touch')return;
+    b.dragging=true;b.startX=e.clientX;b.dragStart=el.scrollLeft;el.setPointerCapture&&el.setPointerCapture(e.pointerId);
+  };
+  el.onpointermove=function(e){
+    if(!b.dragging)return;
+    el.scrollLeft=b.dragStart-(e.clientX-b.startX);
+  };
+  el.onpointerup=function(){b.dragging=false};
+  el.onpointercancel=el.onpointerup;
+}
+function drawBook(id,fromScroll){
+  var b=books[id],el=document.getElementById(id);
+  if(!fromScroll){
+    b.scrolling=true;
+    el.scrollTo({left:b.i*el.clientWidth,behavior:'smooth'});
+    setTimeout(function(){b.scrolling=false},420);
+  }
+  document.getElementById(b.countId).textContent=(b.i+1)+' / '+b.pages.length;
+  document.getElementById(b.prevId).disabled=b.i===0;
+  document.getElementById(b.firstId).disabled=b.i===0;
+  document.getElementById(b.nextId).disabled=b.i===b.pages.length-1;
+  document.getElementById(b.lastId).disabled=b.i===b.pages.length-1;
+  var dots=document.getElementById(b.dotsId);
+  dots.innerHTML=b.pages.map(function(_,i){return '<button class="'+(i===b.i?'active':'')+'" aria-label="'+(i+1)+'" data-i="'+i+'"></button>'}).join('');
+  dots.querySelectorAll('button').forEach(function(btn){btn.onclick=function(){jumpBook(id,+btn.getAttribute('data-i'))}});
+  if(id==='historyBook'){
+    var tl=document.getElementById('timeline');
+    if(tl)tl.querySelectorAll('.tl-item').forEach(function(btn){btn.classList.toggle('active',+btn.getAttribute('data-i')===b.i)});
+  }
+}
+function jumpBook(id,to){var b=books[id];var old=b.i;b.i=Math.max(0,Math.min(b.pages.length-1,to));if(b.i!==old)tapSound('page');drawBook(id)}
+function turnBook(id,dir){jumpBook(id,books[id].i+dir)}
+function renderTermsFaq(){
+  document.getElementById('glossaryGrid').innerHTML=terms.map(function(t){var head=Lang==='zh'?t[1]:t[0],sub=Lang==='zh'?t[0]:t[1];return '<article class="term reveal"><h3>'+head+'</h3><small>'+sub+'</small><p>'+T(t[2])+'</p></article>'}).join('');
+  document.getElementById('faqList').innerHTML=faqs.map(function(f){return '<details class="reveal"><summary>'+T(f.q)+'</summary><p>'+T(f.a)+'</p></details>'}).join('');
+}
+function observeReveals(){
+  var obs=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}})},{threshold:.12});
+  document.querySelectorAll('.reveal:not(.visible)').forEach(function(el){obs.observe(el)});
+}
+function renderAll(){
+  localize();renderHero();renderGods();renderInfo();renderMap();
+  makeBook('historyBook',historyPages,'histCount','histPrev','histNext','histFirst','histLast','histDots');
+  makeBook('mythBook',mythPages,'mythCount','mythPrev','mythNext','mythFirst','mythLast','mythDots');
+  renderTimeline();renderTermsFaq();observeReveals();
+}
+document.getElementById('godSearch').addEventListener('input',function(e){godQuery=e.target.value;renderGods()});
+document.getElementById('langBtn').onclick=function(){tapSound('tap');Lang=Lang==='zh'?'en':'zh';try{localStorage.setItem('mesoLangV2',Lang)}catch(e){};renderAll()};
+document.getElementById('soundBtn').onclick=function(){toggleSound()};
+document.getElementById('menuBtn').onclick=function(){
+  tapSound('tap');
+  var open=document.getElementById('links').classList.toggle('open');
+  this.setAttribute('aria-expanded',open?'true':'false');
+};
+document.getElementById('themeBtn').onclick=function(){
+  tapSound('tap');
+  var cur=document.documentElement.getAttribute('data-theme')==='light'?'dark':'light';
+  document.documentElement.setAttribute('data-theme',cur);try{localStorage.setItem('mesoTheme',cur)}catch(e){}
+};
+try{document.documentElement.setAttribute('data-theme',localStorage.getItem('mesoTheme')||'dark')}catch(e){document.documentElement.setAttribute('data-theme','dark')}
+document.getElementById('toTop').onclick=function(){window.scrollTo({top:0,behavior:'smooth'})};
+window.addEventListener('scroll',function(){
+  var max=document.documentElement.scrollHeight-window.innerHeight;
+  document.getElementById('progress').style.width=(max?window.scrollY/max*100:0)+'%';
+  document.getElementById('toTop').classList.toggle('show',window.scrollY>800);
+  var sections=[].slice.call(document.querySelectorAll('main section[id]'));
+  var current=null;
+  sections.forEach(function(s){if(s.getBoundingClientRect().top<=130)current=s});
+  document.querySelectorAll('.links a').forEach(function(a){a.classList.toggle('active',current&&a.getAttribute('href')==='#'+current.id)});
+});
+function initBgCanvas(){
+  var canvas=document.getElementById('bgCanvas');if(!canvas||!canvas.getContext)return;
+  var ctx=canvas.getContext('2d');
+  var reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var W=0,H=0,DPR=Math.min(window.devicePixelRatio||1,2),mx=.5,my=.5,tmx=.5,tmy=.5,running=true;
+  function resize(){
+    W=canvas.width=Math.max(1,Math.floor(innerWidth*DPR));
+    H=canvas.height=Math.max(1,Math.floor(innerHeight*DPR));
+    canvas.style.width=innerWidth+'px';canvas.style.height=innerHeight+'px';
+  }
+  resize();
+  window.addEventListener('resize',resize);
+  window.addEventListener('pointermove',function(e){tmx=e.clientX/innerWidth;tmy=e.clientY/innerHeight});
+  document.addEventListener('visibilitychange',function(){running=!document.hidden;if(running&&!reduced)requestAnimationFrame(loop)});
+  var starCount=Math.max(60,Math.min(150,Math.floor(innerWidth*innerHeight/9500)));
+  var stars=[];
+  for(var i=0;i<starCount;i++){
+    stars.push({x:Math.random(),y:Math.random()*.66,r:Math.random()*1.5+.5,ph:Math.random()*Math.PI*2,sp:Math.random()*.018+.008,gold:Math.random()<.24});
+  }
+  var moteCount=Math.max(18,Math.min(48,Math.floor(innerWidth/26)));
+  var motes=[];
+  for(var j=0;j<moteCount;j++){
+    motes.push({x:Math.random(),y:Math.random(),r:Math.random()*1.7+.5,vy:Math.random()*.00003+.000012,ph:Math.random()*Math.PI*2});
+  }
+  function skyline(offsetX,alpha){
+    var baseY=H*0.985, unit=Math.min(W,H*1.8)*0.012;
+    ctx.save();ctx.globalAlpha=alpha;ctx.fillStyle='#04060a';
+    var towers=[[.10,3],[.22,4],[.62,3],[.83,5]];
+    towers.forEach(function(t){
+      var cx=t[0]*W+offsetX,tiers=t[1];
+      for(var k=0;k<tiers;k++){
+        var w=unit*(11-k*1.9),h=unit*1.7;
+        ctx.fillRect(cx-w/2,baseY-h*(k+1),w,h-unit*.22);
+      }
+    });
+    ctx.restore();
+  }
+  function frame(){
+    if(!W||!H)return;
+    mx+=(tmx-mx)*.04;my+=(tmy-my)*.04;
+    ctx.clearRect(0,0,W,H);
+    var px=(mx-.5)*18*DPR, py=(my-.5)*10*DPR;
+    for(var i=0;i<stars.length;i++){
+      var s=stars[i];s.ph+=s.sp;
+      var a=.28+Math.sin(s.ph)*.3+.28;
+      ctx.beginPath();
+      ctx.fillStyle=(s.gold?'rgba(225,182,87,':'rgba(255,250,235,')+a.toFixed(2)+')';
+      ctx.arc(s.x*W+px*.35,s.y*H+py*.35,s.r*DPR,0,Math.PI*2);
+      ctx.fill();
+    }
+    for(var j=0;j<motes.length;j++){
+      var m=motes[j];
+      m.y-=m.vy*16.7;m.x+=Math.sin(m.ph+m.y*6)*0.00004;
+      if(m.y<-.02)m.y=1.02;
+      ctx.beginPath();
+      ctx.fillStyle='rgba(244,212,139,.42)';
+      ctx.arc(m.x*W+px,m.y*H+py,m.r*DPR,0,Math.PI*2);
+      ctx.fill();
+    }
+    skyline(px*1.6,.14);
+    if(running&&!reduced)requestAnimationFrame(frame);
+  }
+  function loop(){if(running&&!reduced)requestAnimationFrame(frame)}
+  if(reduced){frame()}else{requestAnimationFrame(frame)}
+}
+initBgCanvas();
+renderAll();
+</script>
+<script src="experience.js?v=20260823-3"></script>
+</body>
+</html>
