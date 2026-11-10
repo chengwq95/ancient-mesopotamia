@@ -1,5 +1,7 @@
 # 两河流域文明全景 · Ancient Mesopotamia
 
+![两河流域文明全景 · Ancient Mesopotamia](docs/screenshot.jpg)
+
 > 古文明系列：[Ancient Egypt](https://github.com/chengwq95/ancient-egypt) · [Ancient Mesopotamia](https://github.com/chengwq95/ancient-mesopotamia) · [Ancient Greece](https://github.com/chengwq95/ancient-greek)
 
 一个中英双语的古代两河流域科普长页面。从苏美尔、阿卡德、巴比伦到亚述，通过神祇、城市、楔形文字、汉谟拉比法典、泥板档案与史诗理解这个文明世界。
@@ -28,3 +30,7 @@
 - **页面中的重建图像均由 AI 生成，并在图片上明确标注**，仅用于视觉呈现，不能作为文物或建筑的视觉依据。
 - 内容为科普性整理，不是学术出版物；年代、译名与争议以页面底部所列博物馆和大学资料为参考。
 - 背景音乐是拟古氛围设计，并非古代两河音乐的精确复原。
+
+## 许可
+
+内容与代码以 [CC BY-NC 4.0](LICENSE) 授权：可在署名且非商业的前提下分享与改编。
